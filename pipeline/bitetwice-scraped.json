@@ -1992,5 +1992,104 @@
     "title": "reviewing Sonia's jerk in Nassau, Bahamas. 🇧🇸🍗",
     "published": "2026-11-11",
     "restaurants": []
+  },
+  {
+    "videoId": "9pVuxQyuJWg",
+    "title": "reviewing iconic street food in Manchester #foodreview",
+    "published": "2026-12-03",
+    "restaurants": []
+  },
+  {
+    "videoId": "O9t75uMLYD8",
+    "title": "Oh no",
+    "published": "2026-12-03",
+    "restaurants": [
+      {
+        "name": "Santa Maria",
+        "location": null,
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "They returned after 3 years; previously gave negative feedback. Tried pizza described as pretty good and a fair price at 10 pounds, calling it a wonderful Neapolitan dish. However, they were told they were not welcome, suggesting tension from their earlier review."
+      }
+    ]
+  },
+  {
+    "videoId": "bTvOZY5XxeM",
+    "title": "London’s most exciting new food opening",
+    "published": "2026-12-03",
+    "restaurants": [
+      {
+        "name": "B. Penhale",
+        "location": "Smithfield",
+        "rating": 8.8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Exciting new restaurant with original, unique menu featuring oysters, mock turtle soup, crab, sausages with gravy, and Irish curry sauce. Presenters praised the quality and creativity of most dishes, though the pie was slightly less impressive."
+      }
+    ]
+  },
+  {
+    "videoId": "lKHEUAtwREU",
+    "title": "reviewing Mr T's in Bradford #foodreview",
+    "published": "2026-12-02",
+    "restaurants": []
+  },
+  {
+    "videoId": "f13OgO1qI60",
+    "title": "Is this London's best Christmas sandwich 🎄🥪 #food  #london",
+    "published": "2026-12-01",
+    "restaurants": [
+      {
+        "name": "Barny Social",
+        "location": "Islington",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "They reviewed Barny Social's Christmas sandwich, which they found delicious with festive spices, crispy carrots, and cranberry sauce. They said it tastes like Christmas dinner and called it 'a decent start' to finding the best Christmas sandwich in London, approving of it at £13."
+      }
+    ]
+  },
+  {
+    "videoId": "LfyZSNDvVgw",
+    "title": "Is this the best breakfast in London? 🍳🥓🧐",
+    "published": "2026-12-01",
+    "restaurants": [
+      {
+        "name": "The Swine",
+        "location": null,
+        "rating": 10,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Exceptional breakfast with Gloucester Old Spot sausages, fried eggs, grilled tomatoes, mushrooms, beans, and homemade chipotle sauce. Presenters called it one of the best breakfasts they've ever had, with perfectly cooked crispy hashbrowns and outstanding bacon. Gerry gave it 9/10, Paul gave 10/10."
+      }
+    ]
+  },
+  {
+    "videoId": "FKvgLxNqRCU",
+    "title": "Paris most iconic bakery",
+    "published": "2026-11-28",
+    "restaurants": []
+  },
+  {
+    "videoId": "dxbCt6Pdawo",
+    "title": "London’s best rotisserie chicken. Baguette",
+    "published": "2026-11-27",
+    "restaurants": [
+      {
+        "name": "<UNKNOWN>",
+        "location": "East Dulwich",
+        "rating": 8.4,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Exceptional grilled chicken baguette sandwich (£13). The chicken is wonderfully seasoned and juicy, with crispy onions, lettuce, and vinaigrette-soaked salad. Fresh bread that's easy to eat. Bite Twice rates it as probably the best grilled chicken sandwich they've had in London."
+      }
+    ]
+  },
+  {
+    "videoId": "d22kViHDHto",
+    "title": "Best smash burger in Paris?",
+    "published": "2026-11-27",
+    "restaurants": []
   }
 ]

@@ -62,6 +62,20 @@
         ],
         "sponsored": false,
         "at": 388
+      },
+      {
+        "videoId": "a4tAE4MSu_8",
+        "videoTitle": "Chefs Kebab Crawl Through London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "More Fallow visited and praised the 100% lamb shoulder doner made in-house for its juicy quality without being oily, with simple ingredients: meat, onion, chili sauce, and lemon. Noted the new automatic slicers.",
+        "verdict": "Luxurious, juicy lamb doner without the oily aftertaste.",
+        "dishes": [
+          "Doner kebab with lamb shoulder"
+        ],
+        "sponsored": false,
+        "at": 39
       }
     ],
     "bestRating": null,
@@ -89,6 +103,20 @@
         ],
         "sponsored": false,
         "at": 965
+      },
+      {
+        "videoId": "a4tAE4MSu_8",
+        "videoTitle": "Chefs Kebab Crawl Through London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Chef's special fried chicken kebab roll praised for convenient packaging and high quality ingredients. More Fallow noted the recognizable fried chicken fat taste and quality of lettuce and parsley.",
+        "verdict": "High quality fried chicken roll with convenient packaging.",
+        "dishes": [
+          "Fried chicken kebab roll"
+        ],
+        "sponsored": false,
+        "at": 73
       }
     ],
     "bestRating": null,
@@ -359,6 +387,63 @@
         ],
         "sponsored": false,
         "at": 1
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Noble Rot Mayfair",
+    "location": "Mayfair",
+    "lat": 51.50651,
+    "lon": -0.1472,
+    "placeId": "94e65fbec132",
+    "mentions": [
+      {
+        "videoId": "zXLHXlQqwJA",
+        "videoTitle": "Chef vs Wine Expert at London's Best Wine Restaurant ft. Tom Gilbey",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "More Fallow (Will and Jack) dined at Noble Rot in a separate dining room, competing in a wine pairing challenge with wine expert Tom Gilbey across appetisers, mains and dessert. They praised the exceptional food quality, the wine list, service, and expertise of the sommelier.",
+        "verdict": "Premier London wine restaurant with exceptional food and wine.",
+        "dishes": [
+          "smoked eel with prunes and horseradish croutons",
+          "surf clams with Sauternes",
+          "grilled langoustines with rosemary butter",
+          "cavatelli with hare stew",
+          "wild mushrooms San Sebastiano style with egg yolk",
+          "grilled tuna belly with kohlrabi and ginger",
+          "fried cod with saffron purée and shrimp croutons",
+          "gnocchi with roasted potatoes and pumpkin",
+          "partridge with bacon and apricots",
+          "guinea fowl"
+        ],
+        "sponsored": false,
+        "at": 7
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Londoner by best mangal",
+    "location": null,
+    "lat": 51.4893755,
+    "lon": -0.20612,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "a4tAE4MSu_8",
+        "videoTitle": "Chefs Kebab Crawl Through London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "",
+        "verdict": null,
+        "dishes": [],
+        "sponsored": false,
+        "at": 5
       }
     ],
     "bestRating": null,

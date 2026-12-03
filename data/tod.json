@@ -290,6 +290,25 @@
     ],
     "sponsored": false,
     "at": 0
+   },
+   {
+    "videoId": "L6LZEk8VGaM",
+    "videoTitle": "Hunting for the UK’s best Xmas dinner #xmas #christmas #london #food",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Robin Gill's acclaimed restaurant featuring a Christmas special menu with whole animal cooking. Tod sampled Guinness braised beef shank pie, flamed scallops, oysters with caviar and seaweed dough, dry-aged steaks, whole duck with cinnamon and cranberries glaze, and suckling pig's head.",
+    "verdict": "Highly acclaimed restaurant with impressive Christmas menu.",
+    "dishes": [
+     "Guinness braised beef shank pie with croissant dough",
+     "Flamed scallops with garlic oil and beef broth glaze",
+     "Oysters with caviar and creamy oyster sauce with seaweed dough",
+     "Dry-aged steaks",
+     "Whole duck with cinnamon and cranberries glaze",
+     "Suckling pig's head"
+    ],
+    "sponsored": false,
+    "at": null
    }
   ],
   "bestRating": null,
@@ -701,10 +720,29 @@
     ],
     "sponsored": false,
     "at": 31
+   },
+   {
+    "videoId": "N7WmNIzzztk",
+    "videoTitle": "I Tried London Most Expensive Steakhouse (Is Salt Bae FINISHED?!)",
+    "rating": 5,
+    "rating_out_of": 5,
+    "sentiment": "positive",
+    "notes": "Tod reviewed multiple premium steaks here, calling it his favorite steakhouse on planet Earth. He ate Galician Blonde (dry-aged 60 days, £5-7 per gram, retired dairy cow with hazelnut/foie gras notes), Black Angus T-bone (1kg, £120/kg from Spain), fillet steak, and cocobay. He praised the perfect charcoal cooking method (9 on-off cycles), incredible flavor, tender fillet, cacio e pepe dip, and unique beef fat chips.",
+    "verdict": "Perfect steakhouse, incredible flavor, tender meat, top vibe",
+    "dishes": [
+     "Galician Blonde (60-day dry-aged)",
+     "Black Angus T-bone (£120/kg)",
+     "Fillet steak",
+     "Cocobay",
+     "Cacio e pepe dip",
+     "Beef fat chips"
+    ],
+    "sponsored": false,
+    "at": 524
    }
   ],
-  "bestRating": null,
-  "bestRatingOutOf": null
+  "bestRating": 5,
+  "bestRatingOutOf": 5
  },
  {
   "name": "Smacks",
@@ -1146,6 +1184,20 @@
     ],
     "sponsored": false,
     "at": 0
+   },
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and personally enjoyed their shawarma at 15p during their daily 11am promotion (first 200). Everything made fresh to order and sliced directly off the spit.",
+    "verdict": "15p shawarma is an incredible bargain deal.",
+    "dishes": [
+     "Shawarma"
+    ],
+    "sponsored": false,
+    "at": 5
    }
   ],
   "bestRating": null,
@@ -1450,6 +1502,20 @@
     ],
     "sponsored": false,
     "at": 0
+   },
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and praised their T&S (Turkish sandwich) for £4.50, made fresh to order with lamb mince, herbs and spices. He calls it arguably the best bite in London for under £5.",
+    "verdict": "Best bite under £5: T&S with fresh lamb and spices.",
+    "dishes": [
+     "T&S (Turkish sandwich)"
+    ],
+    "sponsored": false,
+    "at": 44
    }
   ],
   "bestRating": null,
@@ -3121,6 +3187,22 @@
     ],
     "sponsored": false,
     "at": 633
+   },
+   {
+    "videoId": "ppqw80s2RtA",
+    "videoTitle": "FAMOUS ROAST MEAT IN CHINATOWN #london #chinese #chinesefood #foodie #food AD with Uber",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visits the basement kitchen and reviews their famous roast meats including Peking duck cooked by Chef Fang over 30 years, pork belly, and char siu with honey glaze. He states he comes here once a month.",
+    "verdict": "Incredible roast meats; crispy skin and juicy meat throughout.",
+    "dishes": [
+     "Peking duck",
+     "pork belly",
+     "char siu"
+    ],
+    "sponsored": true,
+    "at": 0
    }
   ],
   "bestRating": 8,
@@ -3146,6 +3228,1763 @@
     ],
     "sponsored": false,
     "at": 896
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "AGORA souvla bar",
+  "location": "Borough Market",
+  "lat": 51.5054,
+  "lon": -0.09008,
+  "placeId": "2e4c2ecd9ea9",
+  "mentions": [
+   {
+    "videoId": "Qg1q8Ztoqao",
+    "videoTitle": "EVERY DISH IS UNDER £20 💰 ✅  this is agora, borough market #london #cheapeats #foodie #cheap (gift)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod features Agora at Borough Market, highlighting that every dish is under £20.",
+    "verdict": "Every dish is under £20.",
+    "dishes": [],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Mitsu London",
+  "location": "London",
+  "lat": 51.5251199,
+  "lon": -0.0824328,
+  "placeId": "95f17030b394",
+  "mentions": [
+   {
+    "videoId": "lZYix3fTi6o",
+    "videoTitle": "CRAZIEST JAPANESE RESTAURANT IN LONDON 🍱 #london #japanesefood #japan #food AD",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "A Japanese tuna restaurant described as the 'craziest' in London. Tod features and reviews this restaurant in the video.",
+    "verdict": "Craziest Japanese tuna restaurant in London.",
+    "dishes": [],
+    "sponsored": true,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Sandwich Sandwich",
+  "location": null,
+  "lat": 51.51111,
+  "lon": -0.07995,
+  "placeId": "a530edbcff4a",
+  "mentions": [
+   {
+    "videoId": "UCwkNU9BAQc",
+    "videoTitle": "I tried a three Michelin star sandwich 🌟 🌟 🌟 #london #foodie #food #michelin AD",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "",
+    "verdict": null,
+    "dishes": [],
+    "sponsored": true,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Bricco e Bacco",
+  "location": "Fitzrovia",
+  "lat": 51.51827,
+  "lon": -0.13467,
+  "placeId": "cbda934392fc",
+  "mentions": [
+   {
+    "videoId": "rBq_lA7frTc",
+    "videoTitle": "I’ve been gate keeping this London steakhouse for too long #london #steak #foodie #food",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod's personal favorite Italian steakhouse, calling it the best in London. Family-run Sicilian steakhouse run by Italian butchers since 2003, known for varieties of red meat including Sashi from Finland and Rubia Gallega from Spain. Recommends A5 Wagyu, carbonara, tagliatelle with truffle, and steaks served on hot salt blocks.",
+    "verdict": "Best Italian steakhouse in London; competes with San Sebastian.",
+    "dishes": [
+     "A5 Wagyu Nara with homemade Wagyu Accarino cheese",
+     "Tagliatelle with butter, cheese, and fresh truffle",
+     "Steaks (Sashi from Finland, Rubia Gallega from Spain)"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Kismet",
+  "location": "Borough Market",
+  "lat": 51.5054783,
+  "lon": -0.08989219999999999,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "kWaKaEflDoY",
+    "videoTitle": "New Turkish Meyhane in borough market #borough #london #londonfood # Turkish #turkishfood",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited the new Turkish meyhane in Borough Market, located upstairs behind the stairs in the Globe pub. He tried their £50 tasting menu featuring meze with five sauces, smoky vegetables and bulgur kefte, assorted kebabs, sheftalia (Cypriot cutlet), French fries, and baklava.",
+    "verdict": "Incredible flavors and aromas, sheftalia was best. Worth the £50 tasting menu.",
+    "dishes": [
+     "meze with five sauces",
+     "smoky vegetables and bulgur kefte",
+     "assorted kebabs",
+     "sheftalia (Cypriot cutlet)",
+     "French fries",
+     "baklava"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Fallow",
+  "location": "St James",
+  "lat": 51.51115,
+  "lon": -0.13951,
+  "placeId": "69b681f0e0af",
+  "mentions": [
+   {
+    "videoId": "vVfe2oYBKxY",
+    "videoTitle": "24 HOURS IN LONDON'S BUSIEST RESTAURANT (FALLOW)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod spends a full 24 hours behind the scenes at Fallow, London's busiest restaurant, experiencing breakfast, lunch and dinner service. He tries dishes from across the menu including the Royale, mushroom parfait, corn ribs, beef ribs, pig's head, cod's head, English Wagyu steak, Iberico pork chop, and desserts. He also visits sister restaurant Fowl for their fried chicken and hot wing challenge.",
+    "verdict": "Incredible operation, stunning food, highly technical execution.",
+    "dishes": [
+     "Royale (croissant muffin with sausage, egg, cheese)",
+     "Black pudding Benedict",
+     "Corn ribs",
+     "Mushroom parfait",
+     "Beef ribs",
+     "Potato waffle with Bloody Mary ketchup",
+     "Pig's head",
+     "Cod's head with sriracha butter",
+     "English Wagyu steak",
+     "Iberico pork chop",
+     "Chelsea tart",
+     "Baron Bigod cheese on waffle"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Umana Yana",
+  "location": null,
+  "lat": 51.45044,
+  "lon": -0.10036,
+  "placeId": "35b8ab64402b",
+  "mentions": [
+   {
+    "videoId": "z_1VS2ipfug",
+    "videoTitle": "UPDATE: Struggling roti shop with no customers 🥹🥹🥹 #london #supportlocal #foodie ad/gift",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "negative",
+    "notes": "Tod revisits this struggling roti shop that was making only £20 a day due to phone boxes blocking its entrance. The shop has since received support from Flat Pack with a £5,000 cheque, and now has significantly more customers.",
+    "verdict": "Struggling but now getting support and customers.",
+    "dishes": [
+     "roti"
+    ],
+    "sponsored": true,
+    "at": 0
+   },
+   {
+    "videoId": "tsbnu_Hft8o",
+    "videoTitle": "She needs your help to survive ❤️ #brixton #londonfood #familybusiness (gift/ad)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Debbie runs this family roti shop serving homemade curries (12 fresh daily), cod fish fritters, and homemade roti she's been perfecting since age 9. The shop faces difficulties after council installed telegram boxes blocking the storefront view, impacting sales.",
+    "verdict": "Excellent fritters and curries; supportive community.",
+    "dishes": [
+     "cod fish fritters",
+     "homemade curries",
+     "homemade roti"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Sarnie Social - delivery only",
+  "location": "Islington, North London",
+  "lat": 51.543387599999996,
+  "lon": -0.1146666,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "5bjMugFXeUg",
+    "videoTitle": "NEW EGYPTIAN SANDWICHES IN NORTH LONDON 🥪 🇪🇬",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Egyptian sandwich bar opened by owner Seif, a former corporate baker. Tod tries beef ribs with dates and chimichurri, and fried chicken sandwich (top three of all time). Also mentions their triple chocolate peanut butter molasses cookies.",
+    "verdict": "Exceptional Egyptian sandwiches; fried chicken in top three ever.",
+    "dishes": [
+     "Beef ribs sandwich with dates and chimichurri",
+     "Fried chicken sandwich with habanero sauce",
+     "Triple chocolate salted peanut butter molasses cookies"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Makhanza - Pan Indian Kitchen",
+  "location": "London",
+  "lat": 51.558260499999996,
+  "lon": -0.11818079999999999,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "jwTa426lzl4",
+    "videoTitle": "HELPING STRUGGLING FAMILY BUSINESS WHICH IS CLOSING 🇮🇳 🥹 #indianfood #food #supportlocal",
+    "rating": 10,
+    "rating_out_of": 10,
+    "sentiment": "positive",
+    "notes": "Tod visited to support this family-run Indian restaurant on the verge of closing. The owners were positive and made all dishes fresh to order using family recipes. Tod praised the homemade onion bhajis (crispy, made to order), pani puri, chef's lamb curry (described as 10/10 with deep aromatics and tender lamb, served with flaky roti), and butter chicken (ranked in top three ever had).",
+    "verdict": "Family recipes, fresh-made dishes, exceptional curries and breads.",
+    "dishes": [
+     "Chef's lamb curry",
+     "Onion bhajis",
+     "Pani puri",
+     "Butter chicken",
+     "Chicken tikka bites",
+     "Roti"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": 10,
+  "bestRatingOutOf": 10
+ },
+ {
+  "name": "Hot Bird®",
+  "location": "London",
+  "lat": 51.467954399999996,
+  "lon": -0.3656511,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "spyMG56oC3M",
+    "videoTitle": "£6.50 BEST NASHVILLE FRIED CHICKEN SANDWICH 🥪 🌶️ #nashville #friedchicken #london #cheap",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod reviewed Hot Bird's Nashville fried chicken sandwich (£6.50), praising their secret double-bread technique, spicy Nashville-style oil, and homemade spicy mayonnaise. He also noted their huge chicken chop for £4 and mentioned they're competing at this year's Roost Festival.",
+    "verdict": "Best Nashville fried chicken sandwich in London for the price.",
+    "dishes": [
+     "Nashville fried chicken sandwich",
+     "Chicken chop"
+    ],
+    "sponsored": false,
+    "at": 0
+   },
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and praised their Nashville fried chicken prepared to order for £7.50. He describes the spice blend as transporting his mind to a new dimension, and calls the value for money 'obscene'.",
+    "verdict": "Nashville fried chicken, insane value, mind-blowing spice.",
+    "dishes": [
+     "Nashville fried chicken"
+    ],
+    "sponsored": false,
+    "at": 81
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Oudh 1722",
+  "location": "London",
+  "lat": 51.5041191,
+  "lon": -0.0949719,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "FpS2xmxNrAU",
+    "videoTitle": "Best Indian restaurant in London? #indianfood #london #londonfood #india",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this new opening from two Michelin star chef Aktar Islam and gave extensive personal review. He highlighted the exceptional quality across multiple dishes: fire-roasted king prawns, lamb chops cooked over charcoal, malai murgh chicken leg, butter chicken, oxtail biryani, and lamb shoulder in pastry. Called it 'one of the best openings to ever happen in London.'",
+    "verdict": "Exceptional Awadhi cuisine; potentially best Indian in London.",
+    "dishes": [
+     "poppadoms",
+     "golgappa",
+     "fire roasted king prawn",
+     "lamb chop",
+     "malai murgh chicken leg",
+     "butter chicken",
+     "oxtail biryani",
+     "lamb shoulder in pastry"
+    ],
+    "sponsored": false,
+    "at": 6
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Rock and Sole Plaice",
+  "location": "London",
+  "lat": 51.51482,
+  "lon": -0.12511,
+  "placeId": "c730a722a4f5",
+  "mentions": [
+   {
+    "videoId": "0HCA_tHEENc",
+    "videoTitle": "Southern or Nothern chippies? Ft Tom Aspinal #mma #fishandchips #foodie",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this 150-year-old London chippy (oldest in London, survived two world wars) and reviewed their battered cod, battered sausage, and London sides including pickles, coleslaw, and pickled egg with guest Tom Aspinal.",
+    "verdict": "Northern chippies better than southern; tried their cod and sausage.",
+    "dishes": [
+     "battered cod",
+     "battered sausage",
+     "pickles",
+     "coleslaw",
+     "pickled egg"
+    ],
+    "sponsored": false,
+    "at": 5
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Chez Rose",
+  "location": "London",
+  "lat": 51.5135423,
+  "lon": -0.1422513,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "bEFDiRn2Zqw",
+    "videoTitle": "LONDON’S newest French bistro #foodie #bistro #london #frenchfood",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this French bistro opened by Spencer, a two-Michelin-star chef. He praised the hand-dived scallops with Café de Paris butter, the steak au poivre, and especially the sharing chocolate souffle, rating it among London's elite restaurants.",
+    "verdict": "Exceptional French bistro; elite London dining.",
+    "dishes": [
+     "hand-dived scallops with Café de Paris butter",
+     "steak au poivre",
+     "triple-cooked Hasselback potatoes",
+     "chicken with morel mushroom",
+     "sharing chocolate souffle"
+    ],
+    "sponsored": false,
+    "at": 10
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "27 Old Compton Street",
+  "location": "Soho",
+  "lat": 51.51303,
+  "lon": -0.13136,
+  "placeId": "442370ce1c6d",
+  "mentions": [
+   {
+    "videoId": "_RFSUz1Ktdk",
+    "videoTitle": "This spot in Soho serves pasta until 1am from £10 #pasta #soho #london #foodie",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Late night Italian restaurant serving pasta until 1am. Owner makes fresh pasta downstairs, Chef Bruno upstairs. Tod tried mushroom and truffle lasagna, pistachio carbonara (traditional with egg yolk and pistachio paste), vodka pasta, beef ragu, and complimentary pistachio deep-fried gnocchi balls.",
+    "verdict": "Exceptional pasta quality, must-visit late night spot.",
+    "dishes": [
+     "Pistachio carbonara",
+     "Mushroom and truffle lasagna",
+     "Vodka pasta",
+     "Beef ragu",
+     "Pistachio deep-fried gnocchi balls"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Row on 5",
+  "location": "Savile Row",
+  "lat": 51.5105,
+  "lon": -0.13986,
+  "placeId": "2500dd16799e",
+  "mentions": [
+   {
+    "videoId": "_3LYBnLtCT0",
+    "videoTitle": "Is London’s Best Restaurant Worth £1250?!",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and experienced the full tasting menu. He praised it as one of the best meals he's ever had, highlighting the two Michelin star achievement, luxurious ambiance, exceptional sourcing (bluefin tuna from Spain/Cornwall, hand-dived scallops from Orkney Islands, Shizuka Crown melons at £85 each), and meticulous service. The £250 tasting menu features multiple courses including oysters, tuna, scallops, lobster, venison, caviar courses, and desserts.",
+    "verdict": "One of the best meals I've ever had in my life.",
+    "dishes": [
+     "Cheese and onion snack with Périgord truffle jelly",
+     "Louis oysters from Carlingford with caviar and bergamot gel",
+     "Bluefin tuna atoro with yuzu kosho and ponzu cream",
+     "Hand-dived scallop course steamed at 38°C with sake and green shiso",
+     "Lobster with Singapore chili sauce and lobster bisque",
+     "Venison sika deer with hoisin sauce",
+     "Caviar course with crème cru mousseline",
+     "Potato dish with butter and caviar",
+     "Melon granita with vanilla ice cream"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Bertotti Hammersmith Gelato & Coffee",
+  "location": "Hammersmith",
+  "lat": 51.49744,
+  "lon": -0.22738,
+  "placeId": "e31e0d045498",
+  "mentions": [
+   {
+    "videoId": "a4ZWWl16GiE",
+    "videoTitle": "Update: Struggling Gelato Business + HUGE SURPRISE #london #londonfood #gelato #supportlocal ad",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "",
+    "verdict": null,
+    "dishes": [],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Spud Hut",
+  "location": "London Bridge",
+  "lat": 51.5060715,
+  "lon": -0.0869505,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "dVpjszfJ-lA",
+    "videoTitle": "UK’s biggest potato 🥔 #potato #spud #britishfood",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and was impressed by the UK's biggest jacket potatoes at £5 each with toppings (butter, cheese, beans, tuna), though the cheese could have been more melted.",
+    "verdict": "Impressive size but cheese could be more melted.",
+    "dishes": [
+     "jacket potato with butter, cheese, beans, tuna"
+    ],
+    "sponsored": false,
+    "at": 5
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Meat Market barbecue",
+  "location": null,
+  "lat": 51.569526800000006,
+  "lon": -0.0247013,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "mUj59qA7GOU",
+    "videoTitle": "New Texas bbq in London #bbq #london #foodie #shorts",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this new Texas-style barbecue pop-up and tried multiple dishes including 40-lb Wagyu beef shin, clod/beef shoulder, smoked beef cheeks, and roasted pork slice. He expressed strong enthusiasm, comparing the experience to being back in Texas and praising the texture and smokiness of the meat.",
+    "verdict": "Incredible new Texas barbecue bringing fresh London scene vibrancy.",
+    "dishes": [
+     "40-lb Wagyu beef shin",
+     "clod/beef shoulder",
+     "smoked beef cheeks",
+     "roasted pork slice"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Fruttini",
+  "location": "London",
+  "lat": 51.502020599999994,
+  "lon": -0.22930090000000003,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "gSOPGMNUgGs",
+    "videoTitle": "VIRAL REAL FRUIT SOBETS IN LONDON 🇬🇧 🥭 #london #foodie #icecream #dessert",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod tried the viral real fruit French sorbets. He praised the natural flavors popping off with the pineapple, the whole mango variety, the passion fruit as people's favorite with visible pulp, and the cacao bean as his standout favorite.",
+    "verdict": "Viral real fruit sorbets with excellent natural flavors.",
+    "dishes": [
+     "pineapple sorbet in fruit",
+     "mango sorbet in fruit",
+     "passion fruit sorbet in fruit",
+     "cacao bean sorbet in fruit"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Shahanshah",
+  "location": "Southall",
+  "lat": 51.51292,
+  "lon": -0.37198,
+  "placeId": "647900077e82",
+  "mentions": [
+   {
+    "videoId": "7HyqOU2onCQ",
+    "videoTitle": "I Ate Every Food in London’s Little India (Ultimate Southall Guide)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited with Dan and personally ate and reviewed their famous samosas (75p each). Vegetarian Sikh Punjabi restaurant known for consistent, well-made samosas with generous filling and fresh oil changed throughout the day. Also serves dal makhani and tarka dal.",
+    "verdict": "Most iconic and consistent samosas in the UK.",
+    "dishes": [
+     "samosas",
+     "dal makhani",
+     "tarka dal"
+    ],
+    "sponsored": false,
+    "at": 74
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Rita's",
+  "location": "Southall",
+  "lat": 51.51176,
+  "lon": -0.38124,
+  "placeId": "c71400e6d94d",
+  "mentions": [
+   {
+    "videoId": "7HyqOU2onCQ",
+    "videoTitle": "I Ate Every Food in London’s Little India (Ultimate Southall Guide)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod and Dan visited this street food spot. Tod ate chaat, Amritsari fried fish (pollock with gram flour coating), and chicken tikka wrap. The chaat is praised for balanced sweet, salty, spicy, tangy flavors with good texture that absorbs sauce without disintegrating.",
+    "verdict": "Excellent chaat and street food; Indian version of crisps.",
+    "dishes": [
+     "chaat",
+     "Amritsari fried fish",
+     "chicken tikka wrap",
+     "mixed kulcha thali",
+     "chole bhature"
+    ],
+    "sponsored": false,
+    "at": 372
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Chadka Corner",
+  "location": "Southall Broadway",
+  "lat": 51.51117,
+  "lon": -0.37729,
+  "placeId": "41c73faca267",
+  "mentions": [
+   {
+    "videoId": "7HyqOU2onCQ",
+    "videoTitle": "I Ate Every Food in London’s Little India (Ultimate Southall Guide)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod and Dan visited this bhel puri stall, established in 2012 as Southall Broadway's first roadside bhel puri stand. Tod ordered and ate a spicy bhel puri, describing the mint as particularly strong and the texture as impressive. Dan explained it as the originator that inspired others along Broadway.",
+    "verdict": "Best bhel puri in Southall; mint flavor particularly strong.",
+    "dishes": [
+     "bhel puri"
+    ],
+    "sponsored": false,
+    "at": 716
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Dishoom Carnaby",
+  "location": "Carnaby",
+  "lat": 51.5131,
+  "lon": -0.14011,
+  "placeId": "80093fb4d559",
+  "mentions": [
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod calls Dishoom's breakfast naan wraps his low-key favorite breakfast in London, starting from £10. Features full English breakfast inside naan finished with sweet chili jam.",
+    "verdict": "Best breakfast in London, naan wraps with full English.",
+    "dishes": [
+     "Breakfast naan wraps"
+    ],
+    "sponsored": false,
+    "at": 16
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Fortitude Bakehouse",
+  "location": null,
+  "lat": 51.52284,
+  "lon": -0.12422,
+  "placeId": "b64630e1fed9",
+  "mentions": [
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod calls the beignets 'unbeaten', describing how they drizzle melted chocolate, add coffee cream, and dip it in chocolate.",
+    "verdict": "Beignets are still unbeaten; chocolate drizzle and dip.",
+    "dishes": [
+     "Beignets"
+    ],
+    "sponsored": false,
+    "at": 32
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Noodle Inn Soho",
+  "location": null,
+  "lat": 51.513851499999994,
+  "lon": -0.1297458,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited before it was busy and was blown away by their oil spill beef short rib wide noodles for less than £20, calling it a bargain.",
+    "verdict": "Oil spill beef short rib noodles are a bargain.",
+    "dishes": [
+     "Oil spill beef short rib wide noodles"
+    ],
+    "sponsored": false,
+    "at": 68
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Beigel Bake",
+  "location": "Brick Lane",
+  "lat": 51.52448,
+  "lon": -0.0717,
+  "placeId": "ca32905b898a",
+  "mentions": [
+   {
+    "videoId": "EUI1vrPAOwE",
+    "videoTitle": "Best of London guide for under £15 #london #londonfood #cheap #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod calls it a London staple, open 24/7 with everything made to order, packed with meat for £6.50.",
+    "verdict": "24/7 London staple, made to order, meat-packed.",
+    "dishes": [
+     "Beigel"
+    ],
+    "sponsored": false,
+    "at": 74
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Maureen's Brixton Kitchen",
+  "location": "Brixton",
+  "lat": 51.45886,
+  "lon": -0.10965,
+  "placeId": "3090b2a06fee",
+  "mentions": [
+   {
+    "videoId": "G8eHaAhMY8A",
+    "videoTitle": "I tried London’s OLDEST Backyard Restaurant (INSANE £20 Jamaican Platter)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and personally tasted multiple dishes. He praised it as some of the best Caribbean food he's eaten outside of Jamaica, calling it authentic Jamaican with dishes cooked traditionally using tire rims and charcoal.",
+    "verdict": "Exceptional Caribbean food, best in London. Authentic.",
+    "dishes": [
+     "curried goat",
+     "oxtail",
+     "jerk chicken",
+     "fried chicken",
+     "pepper steak",
+     "rice and peas",
+     "macaroni cheese",
+     "steamed cabbage",
+     "plantain"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "CZER",
+  "location": "Mayfair",
+  "lat": 51.513322099999996,
+  "lon": -0.15423399999999998,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "yVixVfJVVKA",
+    "videoTitle": "Trying the viral chopped Caesar Wrap #london #londonfood #viralfood #shorts l",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Viral chopped chicken Caesar wrap at the back of a convenience store in Mayfair, established 1981. Tod ate both the classic Caesar and spicy picante versions, praising the structural integrity and favorable comparison to New York version.",
+    "verdict": "Excellent wrap, on par with or better than New York.",
+    "dishes": [
+     "Chopped Chicken Caesar Wrap",
+     "Picante Wrap with flaming hot crisps"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Streatham Kitchen",
+  "location": "Streatham",
+  "lat": 51.4283,
+  "lon": -0.13238,
+  "placeId": "2a01c7d19ab7",
+  "mentions": [
+   {
+    "videoId": "Ia2KbYP2gLA",
+    "videoTitle": "I Discovered London’s Craziest Hidden Restaurant",
+    "rating": 4.8,
+    "rating_out_of": 5,
+    "sentiment": "positive",
+    "notes": "Tod's favourite restaurant and a major hidden gem. Owner Kai is self-taught and evolved the restaurant from a food truck in Crystal Palace to a family-run establishment over 8 years. Tod ate and reviewed multiple dishes including carabineros prawns, scallops, Spanish octopus, and suckling pig.",
+    "verdict": "One of London's biggest hidden gems. Best suckling pig and prawn dishes.",
+    "dishes": [
+     "Carabineros prawns",
+     "Scallops",
+     "Spanish octopus (4kg Galician)",
+     "Suckling pig (Segovian, pre-order £230)",
+     "Global meat platter (£80)",
+     "Rosemary spiced potatoes"
+    ],
+    "sponsored": false,
+    "at": 52
+   }
+  ],
+  "bestRating": 4.8,
+  "bestRatingOutOf": 5
+ },
+ {
+  "name": "Grappelli Deli & Butchery",
+  "location": "Clapham",
+  "lat": 51.4596209,
+  "lon": -0.1662573,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "uJvEVtT87Dw",
+    "videoTitle": "LONDON’s NEW SECRET RESTAURANT IN ITALIAN BUTCHERY & DELI 🇮🇹  #clapham #londonfood #italianfood",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this secret Italian deli and butchery owned by chef Alessandro Galapini. Features rotisserie chicken described as top three in London, dry-aged Italian steaks served Tuscan style with buttered thyme, in-house pasta making, and butchery with Italian meats.",
+    "verdict": "Rotisserie chicken easily top three in London; excellent Tuscan steaks.",
+    "dishes": [
+     "Rotisserie chicken with 48-hour reduced chicken broth gravy",
+     "Chicken sandwiches",
+     "Dry-aged Italian steaks served Tuscan style with buttered thyme",
+     "In-house made pasta"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "The Pie Crust",
+  "location": "London",
+  "lat": 51.53637,
+  "lon": -0.00387,
+  "placeId": "dc2fc60b97c3",
+  "mentions": [
+   {
+    "videoId": "kAwo6NCSIOc",
+    "videoTitle": "There’s not many places like this left #london #cafe #thaifood #londonfood #shorts",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "42-year-old Thai cafe run by owners who have lived upstairs for 42 years. Homemade food at very cheap prices (mostly under £10), with £2 corkage. Owner Sujan DJs between courses. Tod praised the prawn pad Thai (£10), pineapple rice, and fish curry highly.",
+    "verdict": "Exceptional Thai food, amazing value, must visit.",
+    "dishes": [
+     "prawn pad Thai",
+     "pineapple rice",
+     "fish curry"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Sushi Pops",
+  "location": "London",
+  "lat": 51.5235399,
+  "lon": -0.0768137,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "wrcE1cm4WBM",
+    "videoTitle": "Sushi push pops in London #sushi #london #viralfood #shorts",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod reviewed multiple sushi push pop options including Devon spicy tuna roll with orange tapioca balls, tempura king prawn with avocado, and roast Yorkshire beef option. He praised the fresh rice, miso clotted cream, and pickled rhubarb, noting the fun novelty factor.",
+    "verdict": "Fun sushi push pops; fresh rice, miso clotted cream, pickled rhubarb.",
+    "dishes": [
+     "Devon spicy tuna roll",
+     "tempura king prawn with avocado",
+     "roast Yorkshire beef option"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Island",
+  "location": "May Street Market",
+  "lat": 51.53706,
+  "lon": -0.1264,
+  "placeId": "dabcf0576853",
+  "mentions": [
+   {
+    "videoId": "No_62gGJ9QM",
+    "videoTitle": "Hunting for LONDON’S best roast dinner #roast #london #foodie #roastbeef #sundayroast",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited Island in May Street Market and ate their sharing roast platter (£36/person) featuring four meats including porquetta, dry-aged roast beef, char grilled roast chicken, and beef cheat. Also tried their sharing T-bone steak roast and sticky beef jus with chocolate cake.",
+    "verdict": "Best roast in London with exceptional quality meats.",
+    "dishes": [
+     "Lobster and wagyu lasagna",
+     "Sharing roast platter with porquetta, dry-aged roast beef, char grilled roast chicken, beef cheat",
+     "Sharing T-bone steak roast",
+     "Sticky beef jus",
+     "Chocolate cake"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Archie’s Doubles",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.5032709,
+  "lon": -0.22656250000000003,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "ZsamTVmYji8",
+    "videoTitle": "LONDON’S most underrated market #foodie #london #londonmarket #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and tasted hot doubles made fresh to order topped with chickpea curry and mutton with homemade sauces. Trinidadian food described as exceptional at £3.50.",
+    "verdict": "Fresh, affordable Trinidadian doubles at its finest.",
+    "dishes": [
+     "hot doubles with chickpea curry and mutton"
+    ],
+    "sponsored": false,
+    "at": 17
+   },
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Caribbean stall serving doubles (bara filled with chana and meat). Owner from Trinidad and Tobago makes fresh bara daily. Tod praised the authentic flavors, spices, sauces, and value at £3.50 for a double or £5 for a large.",
+    "verdict": "Authentic, properly cooked Trinidad food with great value.",
+    "dishes": [
+     "Beef and sausage doubles",
+     "Double cheese doubles"
+    ],
+    "sponsored": false,
+    "at": 614
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Sam Sandwiches",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.5052771,
+  "lon": -0.2270622,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "ZsamTVmYji8",
+    "videoTitle": "LONDON’S most underrated market #foodie #london #londonmarket #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and tried the King sandwich with mint beef, egg, Algerian sausage, and chips in local bread with multiple sauces. Described as phenomenal at £8. Prices haven't increased in four years.",
+    "verdict": "Phenomenal Algerian sandwiches, unchanged prices for four years.",
+    "dishes": [
+     "King brings a mint beef, egg, Algerian sausage, and chips sandwich"
+    ],
+    "sponsored": false,
+    "at": 42
+   },
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Algerian street food stall. Tod tried beef and merguez sausage sandwich; praised the crispy toasted bread, multiple sauces, and flavor explosion. Noted prices haven't increased in 4 years and you can get double filling for £8.",
+    "verdict": "Contender for best sandwich in London.",
+    "dishes": [
+     "Beef and merguez sausage sandwich"
+    ],
+    "sponsored": false,
+    "at": 81
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "BROTHERS & COUSINS",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.502885799999994,
+  "lon": -0.22653299999999996,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "ZsamTVmYji8",
+    "videoTitle": "LONDON’S most underrated market #foodie #london #londonmarket #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this fishmonger where he could buy fresh catch and have it grilled by the grill master (22 years at market). Charges £10 per kilo, served with chips and salad. Prawns described as absolutely insane.",
+    "verdict": "Fresh-grilled fish and prawns from long-established market grill master.",
+    "dishes": [
+     "prawns grilled over chimney grill with chips and salad"
+    ],
+    "sponsored": false,
+    "at": 54
+   },
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Fishmonger that pairs with Grillmaster for cooking. Tod bought prawns and had them grilled for £10 per kilo, served with chips and salad. Praised the size and quality of the prawns and the charred flavor from the coal-fire grill.",
+    "verdict": "Fantastic partnership; delicious jumbo prawns with perfect smoke.",
+    "dishes": [
+     "Grilled prawns with chips and salad",
+     "Jumbo prawns"
+    ],
+    "sponsored": false,
+    "at": 213
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Delina",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.50394,
+  "lon": -0.22658,
+  "placeId": "e90763a5ac9c",
+  "mentions": [
+   {
+    "videoId": "ZsamTVmYji8",
+    "videoTitle": "LONDON’S most underrated market #foodie #london #londonmarket #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and tasted Ethiopian food with made-to-order ingredients including fermented injera bread and vegetables. Described as 'my favorite bite of the day' with vegetables having exceptional flavor.",
+    "verdict": "Favorite Ethiopian food with incredible vegetable flavor and injera.",
+    "dishes": [
+     "Ethiopian food with vegetables and fermented injera bread"
+    ],
+    "sponsored": false,
+    "at": 74
+   },
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Ethiopian restaurant in market. Owner started as market stall trader, now runs cooking classes and coffee place. Makes injera fresh daily. Tod tried spiced crispy bread and vegetarian platter with beef; praised the fermented bread, balanced spices, and soul food quality.",
+    "verdict": "Soul food with amazing fermented bread; first Ethiopian experience transformed.",
+    "dishes": [
+     "Spiced injera bread",
+     "Vegetarian platter with beef",
+     "Honey wine"
+    ],
+    "sponsored": false,
+    "at": 974
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Mr Dumpling",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.5030814,
+  "lon": -0.22428220000000001,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "ZsamTVmYji8",
+    "videoTitle": "LONDON’S most underrated market #foodie #london #londonmarket #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and tried fresh dumplings made to order in the window. Favorites were crispy dumplings and oil splash dumplings, plus bowls of noodles cut fresh to order by a noodle machine with deep rich flavor broths.",
+    "verdict": "Fresh dumplings and hand-cut noodles with rich, deep broths.",
+    "dishes": [
+     "crispy dumplings",
+     "oil splash dumplings",
+     "bowls of noodles"
+    ],
+    "sponsored": false,
+    "at": 86
+   },
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Dumpling stall at Shepherd's Bush Market with three ladies making dumplings fresh in window. Tod saw them making potsticker and oil-splashed dumplings and watched noodle-making machine in kitchen. Tried oil-splashed dumplings with prawn and pork, potsticker dumplings with beef, and braised beef shin noodles.",
+    "verdict": "Among the best noodle spots in London; game-changing oil-splashed dumplings.",
+    "dishes": [
+     "Oil-splashed dumplings with prawn and pork",
+     "Beef potsticker dumplings",
+     "Braised beef shin noodles"
+    ],
+    "sponsored": false,
+    "at": 1264
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "The Grill Master",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.50396,
+  "lon": -0.22649,
+  "placeId": "28b19d66b947",
+  "mentions": [
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Coal-fire grill at Shepherd's Bush Market where Tod grilled the prawns from Brothers & Cousin's. Known for falafel and halloumi wraps. Tod focused on the grilled prawns experience.",
+    "verdict": "Expert grilling with perfect charred flavor from coal fire.",
+    "dishes": [
+     "Grilled prawns",
+     "Falafel wraps",
+     "Halloumi wraps"
+    ],
+    "sponsored": false,
+    "at": 250
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Osman's Market - Delicious Fresh Juices and Catering",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.5047085,
+  "lon": -0.2264802,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Juice stall run by two brothers with over 16 juices on the menu. Tod tried their beetroot, pomegranate, pineapple, orange, and lime juice with ginger. Praised the punch of ginger, pomegranate flavor, and reasonable pricing at £4.",
+    "verdict": "Amazing fresh juice at great value and punchy flavors.",
+    "dishes": [
+     "Beetroot, pomegranate, pineapple, orange, lime and ginger juice"
+    ],
+    "sponsored": false,
+    "at": 384
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "SOSAKU ONIGIRI",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.5052066,
+  "lon": -0.22630760000000003,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Japanese stall making fresh onigiri (rice balls) daily. Owner cooks rice with gas and makes different flavors fresh each day. Tod tried miso potato soup onigiri and truffle onigiri; praised the fluffy, perfectly cooked rice and balanced flavors.",
+    "verdict": "Fresh, perfectly cooked rice; little taste of Japan in London.",
+    "dishes": [
+     "Miso potato soup onigiri",
+     "Truffle onigiri"
+    ],
+    "sponsored": false,
+    "at": 508
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Falafel Hut",
+  "location": "Shepherd's Bush Market",
+  "lat": 51.50303,
+  "lon": -0.22657,
+  "placeId": "f5a02e298a36",
+  "mentions": [
+   {
+    "videoId": "U0DP2YMbUrE",
+    "videoTitle": "I Tried Every Food Trader At London’s Most Underrated Market",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Falafel stall in market with 24 years history. Owner claims famous customers including Mo Salah. Tod praised the falafel but especially the perfectly confit aubergine with natural sweetness. £5 for full sandwich.",
+    "verdict": "Famous falafel; exceptional confit aubergine makes it special.",
+    "dishes": [
+     "Falafel sandwich"
+    ],
+    "sponsored": false,
+    "at": 872
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Berenjak Mayfair",
+  "location": "Mayfair",
+  "lat": 51.51299,
+  "lon": -0.15091,
+  "placeId": "cc7eec502e6f",
+  "mentions": [
+   {
+    "videoId": "He0B9iNvVFs",
+    "videoTitle": "Best food Persian food? #persian #london #londonfood #kebabs",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and was extremely enthusiastic about the Persian cuisine. Praised the exceptional kebabs cooked over charcoal, Michelin star-quality hummus with black chickpea and walnut, char-grilled lamb chops, and crispy tadig with saffron rice as superior to anywhere else in London.",
+    "verdict": "Exceptional kebabs and hummus; best Persian in London.",
+    "dishes": [
+     "kubideh kebab platter (chicken, lamb, beef)",
+     "char-grilled double lamb chops",
+     "hummus with black chickpea and walnut",
+     "crispy tadig with saffron rice",
+     "red prawns and calamari with red pepper dip",
+     "barbari bread"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Platapian Soho",
+  "location": null,
+  "lat": 51.51418,
+  "lon": -0.13077,
+  "placeId": "a3bc286ce745",
+  "mentions": [
+   {
+    "videoId": "3wYMSbT5KWc",
+    "videoTitle": "Famous spicy basil rice has landed in UK #london #thaifood #popup",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Famous spicy basil rice popup from Bangkok now in London. Tod visited and praised the duck egg dishes with chicken and beef options, highlighting the bubbly crispy egg white texture and creamy yolk with simple garlic, chili and basil flavors evoking authentic Thai street food.",
+    "verdict": "Amazing duck eggs with spicy basil rice; authentic Thai flavors.",
+    "dishes": [
+     "spicy basil rice with duck eggs and chicken",
+     "spicy basil rice with duck eggs and beef"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Meat Stop - Shoreditch",
+  "location": "Shoreditch",
+  "lat": 51.5216499,
+  "lon": -0.0756797,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "EZvHX_U74MY",
+    "videoTitle": "Best Burger In London?",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and gave his own detailed review. He called it \"one of the best burgers I've ever put in my mouth\" and praised the thick juicy beef patties with caramelized crust, gooey cheese, fresh pickles, and brioche bun wrapped in paper parcels. He considers Ben's burgers at the top of London's burger scene.",
+    "verdict": "One of the best burgers ever: thick, juicy, caramelized, gooey cheese.",
+    "dishes": [
+     "Classic burger",
+     "Original Nutter (peanut butter, chili jam)",
+     "Blue cheese burger (Stilton with caramelized onions)",
+     "In-house smashed potatoes"
+    ],
+    "sponsored": false,
+    "at": 328
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Mahali Bakery by Mahali and Co",
+  "location": "Battersea",
+  "lat": 51.4763807,
+  "lon": -0.1487075,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "x79k2Xgf3CI",
+    "videoTitle": "LONDON’S most authentic Filipino bakery - WOW #london #bakery #filipino #shorts",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited and tried multiple pastries including chin-apple double-baked croissant, Milo pastry, ginger creme brulee Danish, sambal bacon and cheese pan sweet, and vanilla cream ensaymada. He was very impressed, calling Filipino bakeries 'the goats of bakeries' and said he could spend all week there.",
+    "verdict": "Exceptional Filipino bakery, could become a local very quickly.",
+    "dishes": [
+     "chin-apple double-baked croissant",
+     "Milo pastry",
+     "ginger creme brulee Danish",
+     "sambal bacon and cheese pan sweet",
+     "vanilla cream ensaymada"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Dom Carnivoro Steakhouse",
+  "location": "Bermondsey",
+  "lat": 51.492577,
+  "lon": -0.062791,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "N7WmNIzzztk",
+    "videoTitle": "I Tried London Most Expensive Steakhouse (Is Salt Bae FINISHED?!)",
+    "rating": 4.2,
+    "rating_out_of": 5,
+    "sentiment": "positive",
+    "notes": "Tod reviewed the unlimited Brazilian meat platter at £35.99 with beef ribs, pork belly, chicken wings, chicken hearts, sausage and 10+ sides totalling over 3kg. He praised the tender, perfectly seasoned meat with beautiful crust, the incredible selection, and authentic Brazilian vibe. Noted the owners opened due to his previous visit bringing them customers.",
+    "verdict": "Incredible value, tender meat, authentic Brazilian vibe",
+    "dishes": [
+     "Unlimited meat platter (£35.99)",
+     "Tomahawk steak",
+     "Steak skewer",
+     "Picanha",
+     "Chicken hearts",
+     "Homemade garlic sauce"
+    ],
+    "sponsored": false,
+    "at": 51
+   }
+  ],
+  "bestRating": 4.2,
+  "bestRatingOutOf": 5
+ },
+ {
+  "name": "Beast and Field",
+  "location": "Mayfair (at Mercato)",
+  "lat": 51.51317,
+  "lon": -0.15282,
+  "placeId": "2b674a59690e",
+  "mentions": [
+   {
+    "videoId": "N7WmNIzzztk",
+    "videoTitle": "I Tried London Most Expensive Steakhouse (Is Salt Bae FINISHED?!)",
+    "rating": 3.4,
+    "rating_out_of": 5,
+    "sentiment": "mixed",
+    "notes": "Tod reviewed the bavette steak combo platter at £30 (or £10 Mon-Thu deal for half bavette) in a converted church setting. He found the steak had good smoky grill flavor and chimichurri, though the meat was slightly tough as expected from the bavette cut. Praised the elevated salad with pomegranate and cheese, though fries were salty.",
+    "verdict": "Good value, smoky grill flavor, tough bavette cut",
+    "dishes": [
+     "Bavette steak combo platter (£30)",
+     "Bavette with chimichurri (£10 Mon-Thu)",
+     "Salad with pomegranate and cheese",
+     "Chips"
+    ],
+    "sponsored": false,
+    "at": 305
+   }
+  ],
+  "bestRating": 3.4,
+  "bestRatingOutOf": 5
+ },
+ {
+  "name": "Nusr-Et Steakhouse London",
+  "location": "Mayfair",
+  "lat": 51.50204,
+  "lon": -0.15877,
+  "placeId": "8d12cbe8e7aa",
+  "mentions": [
+   {
+    "videoId": "N7WmNIzzztk",
+    "videoTitle": "I Tried London Most Expensive Steakhouse (Is Salt Bae FINISHED?!)",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "negative",
+    "notes": "Tod reviewed the most expensive steak on the menu: 680-pound Australian Wagyu loin. The steak arrived cold inside despite impressive presentation with heavy salting. After complaining, restaurant provided a hot plate for Tod to cook it himself. Tod found the flavor adequate but not exceptional for the price, criticizing the lack of sauce and the premium charged purely for the name rather than quality.",
+    "verdict": "Cold service, adequate flavor, paying for name not quality",
+    "dishes": [
+     "Australian Wagyu loin (£680)",
+     "Spinach (£12)",
+     "Various salt presentations"
+    ],
+    "sponsored": false,
+    "at": 892
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "K & K",
+  "location": "Peckham",
+  "lat": 51.468230899999995,
+  "lon": -0.06752540000000001,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "XISIk5ABWQg",
+    "videoTitle": "First time trying Nigerian street food in Peckham 🇳🇬 #nigerian #streetfood #london",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "",
+    "verdict": null,
+    "dishes": [],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Superfish",
+  "location": null,
+  "lat": 51.40321,
+  "lon": -0.19233,
+  "placeId": "61c63574d7c9",
+  "mentions": [
+   {
+    "videoId": "wzC-7ot-HGE",
+    "videoTitle": "50 YEARS OF HISTORY, DONT LET THIS PLACE CLOSE :( 🐟 🍟 #foodie #fishandchips #supportlocal #food",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod highlights this 50-year-old fish and chips establishment to support it and prevent it from closing.",
+    "verdict": "Historic fish and chips place worth supporting.",
+    "dishes": [],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "The Quality Chop House",
+  "location": null,
+  "lat": 51.52474,
+  "lon": -0.1101,
+  "placeId": "bed1b1207184",
+  "mentions": [
+   {
+    "videoId": "Q-rhRAGLwOE",
+    "videoTitle": "London’s OLDEST chop house - dating back to 1869 🥩 #roastdinner #londonfood #sundayroast #foodie",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited for Sunday lunch and gave detailed personal reviews of multiple dishes. He praised the roast beef with bone marrow gravy as a 10 out of 10, the chicken as his favourite, and especially highlighted the confit potatoes cooked in beef fat for 24 hours.",
+    "verdict": "Exceptional roast beef and chicken; world-class confit potatoes and gravy.",
+    "dishes": [
+     "Roast beef with bone marrow gravy",
+     "Chicken",
+     "Confit potatoes",
+     "Roasted saddleback pork",
+     "Pâté in pastry",
+     "Pork shoulder croquettes with anchovy-butter béarnaise"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Yogi's Sri Lankan Kitchen",
+  "location": null,
+  "lat": 51.534975300000006,
+  "lon": -0.1037883,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "Z0JJLlSsLok",
+    "videoTitle": "Please support yogi ❤️ #london #supportlocal #homeless",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited Yogi's first restaurant to support him. He ordered rotis with lamb (£5) and praised the Sri Lankan tea as the best he's ever tasted. He also tried a £15 plate with four types of curries and biryani. Tod was impressed by Yogi's generosity—despite barely making ends meet, Yogi feeds homeless people for free.",
+    "verdict": "Incredible food, amazing person, inspiring story.",
+    "dishes": [
+     "rotis with lamb",
+     "Sri Lankan tea",
+     "curries and biryani plate"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Funky Noodles",
+  "location": "Chinatown, Soho",
+  "lat": 51.51401,
+  "lon": -0.12977,
+  "placeId": "64681baa2dc4",
+  "mentions": [
+   {
+    "videoId": "CHONx0V0dY4",
+    "videoTitle": "UNDER £10 UNLIMITED NOODS IN LONDON 🍜 #london #chinatown #foodie",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod reviewed unlimited noodles under £10 (though commenters note beef noodles are £20 and 'all you can eat' means top-ups of plain noodles).",
+    "verdict": "Unlimited noodles under £10 in Chinatown.",
+    "dishes": [
+     "Unlimited noodles"
+    ],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Rise & Bun Soho",
+  "location": "Golden Square",
+  "lat": 51.5114316,
+  "lon": -0.1367351,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "cxrKZaVw6TU",
+    "videoTitle": "Trying london’s new cinnabun bakery #bakery #london #cinnamonroll #foodie",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this new cinnamon roll bakery in London to try their offerings.",
+    "verdict": "New cinnamon roll bakery in London.",
+    "dishes": [],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "The Pie Den",
+  "location": "Bermondsey",
+  "lat": 51.492410199999995,
+  "lon": -0.0635077,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "p1ajSCP823w",
+    "videoTitle": "Update: struggling pie and mash shop with no customers #foodie #london #support",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "negative",
+    "notes": "Tod visited to support this pie and mash shop, which had been struggling with no customers. Since his previous video, the shop has expanded with more seating, tables, and a tent, now busy with customers.",
+    "verdict": "Shop thriving after Tod's support; great comeback story.",
+    "dishes": [
+     "pie and mash"
+    ],
+    "sponsored": false,
+    "at": 0
+   },
+   {
+    "videoId": "4dNxWXFj2pY",
+    "videoTitle": "Helping a struggling pie and mash shop with 7 customers #london #pieandmash #supportlocal #foodie ad",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited Dennis's struggling pie shop and gave his detailed personal opinion of the pie, mash and gravy (£7.50). He praised the crunch of the dough, the beef fat, the vinegar and gravy, calling it \"incredible\" and \"the best mashed potato pie I've ever had.\" The video focuses on Tod helping the struggling business by securing £3,000 of kitchen equipment sponsorship from Flat-Pack.",
+    "verdict": "Incredible pie and mash; best he's had.",
+    "dishes": [
+     "Pie, mash and gravy",
+     "Mashed potato pie"
+    ],
+    "sponsored": true,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Lahore Karahi",
+  "location": "Tooting",
+  "lat": 51.42958,
+  "lon": -0.16617,
+  "placeId": "8113d52b72b7",
+  "mentions": [
+   {
+    "videoId": "gDcOdfxwhmY",
+    "videoTitle": "Hunting for LONDON’S best mixed grill #foodie #indianfood #food #tooting AD",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "",
+    "verdict": null,
+    "dishes": [],
+    "sponsored": true,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Cinder - St John's Wood",
+  "location": null,
+  "lat": 51.532324599999995,
+  "lon": -0.16951929999999998,
+  "placeId": null,
+  "mentions": [
+   {
+    "videoId": "dX2-wVcmmHE",
+    "videoTitle": "HELP save this incredible neighbourhood restaurant #london #foodie #support",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this restaurant facing closure and was impressed by the tasting menu (£40), highlighting dishes including grilled squid with café de Paris butter, giant shrimp, T-bone steak with marrow, braised beef ribs with chimichurri, and cedar plank salmon. The owner Jake is noted for his obsession with quality produce and even grows herbs on the roof.",
+    "verdict": "Best salmon ever had in a restaurant; stellar dishes.",
+    "dishes": [
+     "grilled squid with café de Paris butter",
+     "giant shrimp cooked over fire with coconut oil and chili",
+     "T-bone steak with beef sauce and marrow",
+     "braised beef ribs with chimichurri",
+     "cedar plank salmon"
+    ],
+    "sponsored": false,
+    "at": 5
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Sabor",
+  "location": null,
+  "lat": 51.51139,
+  "lon": -0.13963,
+  "placeId": "1d27b63d2256",
+  "mentions": [
+   {
+    "videoId": "jN7ZeZhu4LE",
+    "videoTitle": "We ate a baby pig #london #foodie #spanishfood #food",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod visited this Michelin-starred Spanish restaurant and personally reviewed multiple dishes including octopus, tortilla, and suckling pig.",
+    "verdict": "Authentic Spanish food, generous portions at one Michelin star.",
+    "dishes": [
+     "octopus",
+     "tortilla",
+     "suckling pig"
+    ],
+    "sponsored": false,
+    "at": 5
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Vermicelli Fresh pasta and Sourdough Pizza (Tooting Market)",
+  "location": "Tooting",
+  "lat": 51.428929,
+  "lon": -0.1662222,
+  "placeId": "2e518a4ea992",
+  "mentions": [
+   {
+    "videoId": "2GVPx0KdIJQ",
+    "videoTitle": "Cheapest Italian restaurant in London #london #foodie #pasta #tooting #cheapeats",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "Tod reviewed this as the cheapest Italian restaurant in London, focusing on affordable pasta options.",
+    "verdict": "Cheapest Italian restaurant in London.",
+    "dishes": [],
+    "sponsored": false,
+    "at": null
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
+ },
+ {
+  "name": "Fogo de Chão Bishopsgate - Original from Brazil",
+  "location": "London",
+  "lat": 51.51557,
+  "lon": -0.08036,
+  "placeId": "e59ac43b8eae",
+  "mentions": [
+   {
+    "videoId": "UHv3dCDkHkM",
+    "videoTitle": "WORLD’S MOST FAMOUS BRAZILIAN CHURRASCO EXPERIENCE WITH UNLIMITED MEAT?! 🇧🇷🥩 #london #foodie ad",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "",
+    "verdict": null,
+    "dishes": [],
+    "sponsored": true,
+    "at": 5
    }
   ],
   "bestRating": null,

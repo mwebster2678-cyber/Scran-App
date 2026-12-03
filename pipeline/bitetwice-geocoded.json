@@ -1548,9 +1548,24 @@
         ],
         "sponsored": false,
         "at": 2
+      },
+      {
+        "videoId": "m79h7RJLP_g",
+        "videoTitle": "Afghan kitchen 🇦🇫 when Islington institution 🤪",
+        "rating": 8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Gerry and Paul praised the delicious, hearty Afghan food, particularly the chicken in yogurt and lamb dishes. They noted fast service and thought it was worth the restaurant's popularity.",
+        "verdict": "Delicious, hearty Afghan food. Rating around 8/10.",
+        "dishes": [
+          "chicken in yogurt",
+          "lamb dishes"
+        ],
+        "sponsored": false,
+        "at": null
       }
     ],
-    "bestRating": 7.2,
+    "bestRating": 8,
     "bestRatingOutOf": 10
   },
   {
@@ -1687,10 +1702,25 @@
         ],
         "sponsored": false,
         "at": 0
+      },
+      {
+        "videoId": "2bhJrvFL5MQ",
+        "videoTitle": "We review Dave's hot chicken 🍗🤪",
+        "rating": 7.8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice were pleasantly surprised by the fried chicken quality. The breading was excellent and not greasy, with a unique taste compared to UK offerings. The sliders scored 7.5 and the tenders scored 8.2.",
+        "verdict": "Excellent chicken quality; sliders 7.5/10, tenders 8.2/10.",
+        "dishes": [
+          "Sliders",
+          "Tenders"
+        ],
+        "sponsored": false,
+        "at": null
       }
     ],
-    "bestRating": null,
-    "bestRatingOutOf": null
+    "bestRating": 7.8,
+    "bestRatingOutOf": 10
   },
   {
     "name": "West Green Bagels and Juice",
@@ -2184,5 +2214,281 @@
     ],
     "bestRating": null,
     "bestRatingOutOf": null
+  },
+  {
+    "name": "Afrikan Combined",
+    "location": "Shepherd's Bush",
+    "lat": 51.5053822,
+    "lon": -0.226834,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "tiHZYGT35Kw",
+        "videoTitle": "THe Best Soulfood in London 🇯🇲🍲",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Bite Twice praised the jerk chicken, fish curry with rice and peas, plantain, vegetable stew, melon punch and ginger drink as exceptional and authentic. Called it 'a real gem of West London' and 'beyond ratings.'",
+        "verdict": "Exceptional authentic Caribbean soul food, genuine gem.",
+        "dishes": [
+          "jerk chicken",
+          "fish curry with rice and peas",
+          "plantain",
+          "vegetable stew",
+          "melon punch",
+          "ginger drink"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Gerry's Hot Subs",
+    "location": null,
+    "lat": 51.52601,
+    "lon": -0.10853,
+    "placeId": "3f1c18e6a09f",
+    "mentions": [
+      {
+        "videoId": "keHrllDXsvo",
+        "videoTitle": "reviewing Jay rayner's favourite sandwich shop 🥪",
+        "rating": 8.2,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice reviewed Jay Rayner's favourite Philly cheesesteak sandwich. They praised it as wonderful, soft and tender with juicy meat, cheese and gravy. Paul gave it 8/10, noting it was very tasty but the beef could be better and it's quite expensive at £14.",
+        "verdict": "Wonderful soft sandwich, 8/10, very tasty but pricey.",
+        "dishes": [
+          "Philly cheesesteak sandwich"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": 8.2,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Caravaggio gelato",
+    "location": "Camberwell Green",
+    "lat": 51.473973,
+    "lon": -0.0923285,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "UQtJz4WDT3g",
+        "videoTitle": "Desserts spots of London",
+        "rating": 8.4,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Dessert shop with freshly made ice cream and warm desserts like Belgian apple pie, high-quality baklava and chocolate fondant with creamy ice cream.",
+        "verdict": "Great location and quality, worth visiting.",
+        "dishes": [
+          "Belgian apple pie",
+          "baklava",
+          "chocolate fondant with ice cream"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": 8.4,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Dawat",
+    "location": "Tooting",
+    "lat": 51.42982,
+    "lon": -0.16612,
+    "placeId": "61689d55175e",
+    "mentions": [
+      {
+        "videoId": "ysaIOg1JEMA",
+        "videoTitle": "do you know a lunch deal in London better than this? 🤨",
+        "rating": 8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Kebab rolls for £2.49 with fresh homemade naan, well-cooked meat, and excellent yogurt-mint sauce. Presenters were impressed by the quality and value for the price.",
+        "verdict": "Exceptional value kebab rolls at £2.49 in Tooting.",
+        "dishes": [
+          "Kebab roll with homemade naan",
+          "Yogurt-mint sauce"
+        ],
+        "sponsored": false,
+        "at": 5
+      }
+    ],
+    "bestRating": 8,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Wasuya & juice Grab & Go / Authentic West Africa Food",
+    "location": "Petticoat Lane",
+    "lat": 51.5149526,
+    "lon": -0.07378169999999999,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "ppk3p0F7uP0",
+        "videoTitle": "have you ever had a Jerk burrito? 🍗🌯",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Jerk chicken shawarma stall run by Paul's aunt. Fresh chicken and salad, welcoming service. £5 for shawarma with hot sauce, coleslaw and vegetables.",
+        "verdict": "Great value lunch option; Gerry 9/10, Paul 6.8/10.",
+        "dishes": [
+          "Jerk chicken shawarma"
+        ],
+        "sponsored": false,
+        "at": 6
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Bus Cafe",
+    "location": "Waterloo bus station, Southwark",
+    "lat": 51.50283,
+    "lon": -0.10942,
+    "placeId": "025571a7eecd",
+    "mentions": [
+      {
+        "videoId": "5aDKaRfuLv4",
+        "videoTitle": "Eating with the Bus Drivers 🚍🍳",
+        "rating": 6,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice had a traditional English breakfast for £7. They rated it 6/10: sausages were acceptable, bacon was well-cooked, mushrooms were fresh (not tinned), and tea was well-made. Not elite but a good affordable option.",
+        "verdict": "Decent affordable breakfast, solid 6/10.",
+        "dishes": [
+          "English breakfast",
+          "sausages",
+          "bacon",
+          "mushrooms",
+          "beans",
+          "tea"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": 6,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Jersey Mike's Subs",
+    "location": "Soho",
+    "lat": 51.5142273,
+    "lon": -0.1402677,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "inkUDFN4S0k",
+        "videoTitle": "we took our duty to review the New Jersey Mike's! 🥪😐",
+        "rating": 5.3,
+        "rating_out_of": 10,
+        "sentiment": "negative",
+        "notes": "Gerry and Paul visited the newly opened Jersey Mike's and tried the Club Sub, Giant Mike's Way, Cheesesteak and Philadelphia Cheesesteak. They found it an improved Subway with fresh ingredients but criticized the dry bun, dry provolone, tasteless meat, soggy bread and vinegar-heavy flavours. They waited 30-40 minutes and wouldn't recommend it.",
+        "verdict": "Not worth the wait; disappointing sandwich quality.",
+        "dishes": [
+          "Club Sub",
+          "Giant Mike's Way",
+          "Cheesesteak",
+          "Philadelphia Cheesesteak"
+        ],
+        "sponsored": false,
+        "at": 5
+      }
+    ],
+    "bestRating": 5.3,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Coccole window",
+    "location": "Holloway Road",
+    "lat": 51.558761700000005,
+    "lon": -0.1202068,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "Nvwx7kNhdQ4",
+        "videoTitle": "we heard about a place on aholloway road serving tiramisu out of an old cash point  🤓",
+        "rating": 4.5,
+        "rating_out_of": 10,
+        "sentiment": "negative",
+        "notes": "Bite Twice reviewed tiramisu sold from an old ATM window. The tiramisu hadn't set properly—biscuits were crispy instead of soaked, cream was too runny, and it lacked sufficient coffee flavoring. While the flavors were acceptable, the execution was poor and they would not return.",
+        "verdict": "Tiramisu not properly set; crispy biscuits, runny cream.",
+        "dishes": [
+          "Tiramisu (traditional)",
+          "Almond tiramisu"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": 4.5,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Santa Maria",
+    "location": "Ealing",
+    "lat": 51.51247,
+    "lon": -0.30568,
+    "placeId": "3cc7301decb2",
+    "mentions": [
+      {
+        "videoId": "O9t75uMLYD8",
+        "videoTitle": "Oh no",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "Returned after 3 years following their initial negative feedback. They tried the pizza, describing it as pretty good with a fair 10-pound price, calling it a wonderful Neapolitan dish. Despite the tension from their earlier review, they were able to visit and give their own opinion.",
+        "verdict": "Pretty good pizza at a fair price, wonderful Neapolitan dish.",
+        "dishes": [
+          "pizza",
+          "Neapolitan pizza"
+        ],
+        "sponsored": false,
+        "at": 3
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Le Swine",
+    "location": null,
+    "lat": 51.46521,
+    "lon": -0.26224,
+    "placeId": "1b6e328c5439",
+    "mentions": [
+      {
+        "videoId": "LfyZSNDvVgw",
+        "videoTitle": "Is this the best breakfast in London? 🍳🥓🧐",
+        "rating": 10,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice visited and gave their own opinions. They praised the exceptional breakfast with Gloucester Old Spot sausages, perfectly cooked bacon, crispy hashbrowns with homemade chipotle sauce, and outstanding black pudding. Gerry rated it 9/10, Paul 10/10, calling it one of the best breakfasts they've ever had.",
+        "verdict": "One of the best breakfasts in London; 9-10 out of 10.",
+        "dishes": [
+          "Breakfast with Gloucester Old Spot sausages",
+          "Fried eggs",
+          "Grilled tomatoes",
+          "Mushrooms",
+          "Beans",
+          "Toast",
+          "Hashbrowns with chipotle sauce",
+          "Black pudding",
+          "Bacon sandwich"
+        ],
+        "sponsored": false,
+        "at": 8
+      }
+    ],
+    "bestRating": 10,
+    "bestRatingOutOf": 10
   }
 ]

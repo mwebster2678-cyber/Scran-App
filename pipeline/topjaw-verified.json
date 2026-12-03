@@ -14990,5 +14990,307 @@
         "candidates": []
       }
     ]
+  },
+  {
+    "videoId": "KARbNI-4XSU",
+    "title": "Much like Rib ‘N’ Saucy flavour NikNaks, Albers is underrated as hell.",
+    "sponsored": false,
+    "graphics": [],
+    "restaurants": [
+      {
+        "name": "Albers",
+        "location": "Englefield Rd, N1",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Head chef Ania Stanton creates innovative dishes. Topjaw praises the mackerel toast grilled on barbecue, fried tortilla with taramasalata and Scotch bonnet butter, turnips with toasted milk dressing, partridge with cider broth, and banana caramel dessert. Topjaw emphasizes it's underrated with unusual menu items and strongly recommends ordering dessert.",
+        "originalName": "Albers",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": null,
+        "address": "23A Englefield Rd, London N1 4JX",
+        "moment": "0:00",
+        "verdict": "Underrated restaurant with incredible menu and delicious dishes.",
+        "dishes": [
+          "mackerel toast",
+          "fried tortilla with taramasalata and Scotch bonnet butter",
+          "turnips with toasted milk dressing",
+          "partridge with cider broth",
+          "banana caramel dessert"
+        ],
+        "confident": false,
+        "why": "The restaurant name 'Albers' doesn't match any of the candidate places provided (which are all called 'The Albert' or 'Small Beer'), and the address given in the description (23A Englefield Rd, N1 4JX) doesn't match any candidate address.",
+        "candidates": [
+          {
+            "id": "ed787c69b561",
+            "name": "The Albert",
+            "address": "57 Kingston Hill, KT2 7PX"
+          },
+          {
+            "id": "bd63cca4595c",
+            "name": "The Albert",
+            "address": "11 Princess Rd, NW1 8JR"
+          },
+          {
+            "id": "d69136ec5feb",
+            "name": "The Albert",
+            "address": "52 Victoria St, SW1H 0NP"
+          },
+          {
+            "id": "2ec9ad1f849a",
+            "name": "The Albert",
+            "address": "WD6 4PR"
+          },
+          {
+            "id": "75bd95de387c",
+            "name": "Small Beer",
+            "address": "22 Topsfield Parade, N8 8PT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "videoId": "wWA5D3iA8Qo",
+    "title": "Would you have a go on that beating heart? 🫠 @gordonramsay",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "Cobra's",
+        "at": "0:20",
+        "kind": "other",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Amir",
+        "location": null,
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "",
+        "originalName": "Amir",
+        "keep": false,
+        "reason": "guest_recommendation",
+        "placeId": null,
+        "area": null,
+        "address": null,
+        "verdict": "",
+        "dishes": [],
+        "confident": false,
+        "why": "The transcript shows Topjaw speaking with someone (likely a guest or chef named Amir) who describes their nose-to-tail cooking approach. Topjaw reports eating there but the dialogue structure indicates this is a guest's description of their own restaurant/cooking philosophy rather than Topjaw's independent review. No clear evidence Topjaw visited and gave their own first-hand opinion.",
+        "moment": "0:38",
+        "candidates": [
+          {
+            "id": "ef6e61cc5b11",
+            "name": "Samir’s",
+            "address": "1 Apple Market, KT1 1JE"
+          },
+          {
+            "id": "f2c66e5a1b77",
+            "name": "Kami",
+            "address": "260 Kentish Town Rd, NW5 2AA"
+          },
+          {
+            "id": "bcc149570e3d",
+            "name": "Jami",
+            "address": "89 Golders Green Road, NW11 8EN"
+          },
+          {
+            "id": "c7dadf29b254",
+            "name": "Miro",
+            "address": "15 Old Burlington St, W1S 2JR"
+          },
+          {
+            "id": "2b04ec840ccf",
+            "name": "Bami",
+            "address": "10 Wakley St, EC1V 7LT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "videoId": "p3Pm1NtNH9E",
+    "title": "I Think I've Found London's New Best Burger",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "BURGER GANG OR DIE",
+        "at": "0:20",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "BURGER GANG OR DIE",
+        "at": "0:24",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "BURGER GANG OR DIE",
+        "at": "0:28",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "BURGER GANG",
+        "at": "0:36",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "Big Lew Burger Gang or Die",
+        "at": "0:40",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "BLACK BEAR BURGER",
+        "at": "0:44",
+        "kind": "other",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Black Cactus Barbecue",
+        "location": "Walthamstow, East London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Within a brandy distillery, two former construction workers produce celebrated barbecue. Patties are smoked, confited, and seared. Topjaw praised the carefully balanced flavors, tenderness, and called them 'some of the best cheesies around.'",
+        "originalName": "Black Cactus Barbecue",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Walthamstow, East London",
+        "address": null,
+        "verdict": "Carefully balanced, tender smoked burgers.",
+        "dishes": [
+          "OG smoky bourbon ketchup burger",
+          "Simple Jack bacon cheeseburger",
+          "Half pounder with smoked brisket and fig jam",
+          "Miso hoggy with truffle and parmesan"
+        ],
+        "confident": true,
+        "moment": "1:07",
+        "why": "Topjaw visited and ate multiple burgers, giving detailed personal opinions on the quality and flavor."
+      },
+      {
+        "name": "Patty & Pickle",
+        "location": "Blackhorse Road",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Located at XL Brewing Company, run by someone who left corporate sales to pursue burger-making. Serves simple burgers with 2-3 ingredients. Topjaw highlighted excellent meat, crispy edges, soft bun, and well-rounded flavors, calling the double cheeseburger their favorite of the bunch.",
+        "originalName": "Patty & Pickle",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Blackhorse Road",
+        "address": null,
+        "verdict": "Well-rounded burgers with crispy edges and soft bun.",
+        "dishes": [
+          "Chili cheese single",
+          "Bacon jam single",
+          "Double OG"
+        ],
+        "confident": true,
+        "moment": "3:50",
+        "why": "Topjaw visited, tried multiple burgers, and gave personal opinions on taste and texture."
+      },
+      {
+        "name": "Addies",
+        "location": "Newington Green",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "An unassuming pub burger spot with carefully considered components. Uses Japanese milk buns, 40-day dry-aged beef, and house sauce with confit garlic, horseradish, and pickles. The birria burger with beef cheek and consommé was particularly praised as 'terrific.'",
+        "originalName": "Addies",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Newington Green",
+        "address": null,
+        "verdict": "Well-thought-out burgers with quality ingredients and structure.",
+        "dishes": [
+          "Double cheeseburger with house sauce",
+          "Birria with beef cheek and consommé",
+          "Picante with 'Nduja and salsa verde"
+        ],
+        "confident": true,
+        "moment": "8:31",
+        "why": "Topjaw visited, ate multiple burgers, and gave detailed personal opinions on each one."
+      },
+      {
+        "name": "Meat Stop",
+        "location": "Shoreditch, Commercial Street (Commercial Tavern)",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Operating since 2014, now based as a kitchen residency in the Commercial Tavern Victorian pub in Shoreditch. Founded by Ben Page, uses beef reared in Essex. Topjaw tried multiple burgers including classic, PB&J, Trouble, and Blue Magic, with high praise for the balance and burger sauce.",
+        "originalName": "Meat Stop",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Shoreditch",
+        "address": "Commercial Street",
+        "verdict": "Classic burgers with excellent sauce and thoughtful balance.",
+        "dishes": [
+          "Car Boot classic burger",
+          "Original Nutter with peanut butter",
+          "Trouble with bacon, cheese and jalapeño",
+          "Blue Magic with blue cheese"
+        ],
+        "confident": true,
+        "moment": "11:43",
+        "why": "Topjaw visited the residency at Commercial Tavern, tried multiple burgers, and gave personal opinions on taste and balance."
+      }
+    ]
+  },
+  {
+    "videoId": "BcF5ObXoHRo",
+    "title": "Hard to believe this is the only Saudi Arabian restaurant in Europe…",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "Al Zubaidif",
+        "at": "0:36",
+        "kind": "other",
+        "matched": "Hijazi Corner"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Hijazi Corner",
+        "location": "Old Marylebone Rd, London NW1 5RA",
+        "rating": 4.8,
+        "rating_out_of": 5,
+        "sentiment": "positive",
+        "notes": "Chef Ayman's Saudi Arabian restaurant featuring traditional recipes from his mother. Topjaw praised the flavoursome dishes and authentic Saudi coffee service, describing it as the first such restaurant in Britain and Europe.",
+        "originalName": "Hijazi Corner",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": "e677ed9cd681",
+        "area": null,
+        "address": "332 Old Marylebone Rd, NW1 5RA",
+        "verdict": "Incredibly flavoursome; unbelievably authentic experience.",
+        "dishes": [
+          "Kabsa Dam'ah",
+          "Mutabbaq (stacked pie)",
+          "Masub (banana bread pudding)",
+          "Saudi coffee"
+        ],
+        "confident": false,
+        "why": "Topjaw visited, ate, and gave his own detailed opinion of multiple dishes and the dining experience. On screen at 0:36: \"Al Zubaidif\" (The on-screen text \"Al Zubaidif\" at [0:36] is the actual name of the place, which is more accurate than what was heard as \"Jazzy Corner\" or \"Hijazi Corner\" in the automatic captions.)",
+        "moment": "0:16",
+        "onScreen": "Al Zubaidif",
+        "onScreenAt": "0:36",
+        "onScreenDiffers": true
+      }
+    ]
   }
 ]

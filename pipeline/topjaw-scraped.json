@@ -7954,5 +7954,95 @@
         "notes": "Mentioned as a favorite spot with recommendations pinned on a Step Map. Context suggests it may be related to Sunday lunch."
       }
     ]
+  },
+  {
+    "videoId": "KARbNI-4XSU",
+    "title": "Much like Rib ‘N’ Saucy flavour NikNaks, Albers is underrated as hell.",
+    "published": "2026-12-03",
+    "restaurants": [
+      {
+        "name": "Albers",
+        "location": "Englefield Rd, N1",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Head chef Ania Stanton creates delicious and innovative dishes. The video praises the mackerel toast grilled on barbecue, fried tortilla with taramasalata and Scotch bonnet butter, turnips with toasted milk dressing, partridge with cider broth, and banana caramel dessert. Topjaw emphasizes it's an underrated restaurant with unusual menu items alongside obvious dishes, and strongly recommends ordering dessert."
+      }
+    ]
+  },
+  {
+    "videoId": "wWA5D3iA8Qo",
+    "title": "Would you have a go on that beating heart? 🫠 @gordonramsay",
+    "published": "2026-12-01",
+    "restaurants": [
+      {
+        "name": "Amir",
+        "location": null,
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Known for nose-to-tail cooking approach, serving offal and unusual cuts like bull penis. Topjaw praised Amir's cooking technique and willingness to use every part of the animal."
+      }
+    ]
+  },
+  {
+    "videoId": "p3Pm1NtNH9E",
+    "title": "I Think I've Found London's New Best Burger",
+    "published": "2026-11-29",
+    "restaurants": [
+      {
+        "name": "Black Cactus Barbecue",
+        "location": "Walthamstow, East London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Within a brandy distillery, two former construction workers produce celebrated barbecue and smoked burgers. The patties are smoked, confited, and seared. Reviewers praised the carefully balanced flavors and tenderness of the patties, calling them 'some of the best cheesies around.'"
+      },
+      {
+        "name": "Patty & Pickle",
+        "location": "Blackhorse Road",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Run by someone who left corporate sales during furlough to pursue burger-making. Located at XL Brewing Company, they serve simple burgers with 2-3 ingredients per burger. Reviewers highlighted the excellent meat quality, crispy edges, soft bun, and well-rounded flavors, with one calling the double cheeseburger their favorite of the bunch."
+      },
+      {
+        "name": "Addies",
+        "location": "Newington Green",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "An unassuming pub burger spot with carefully considered components. Uses Japanese milk buns, 40-day dry-aged beef, and house sauce with confit garlic, horseradish, and house pickles. The birria burger with beef cheek and consommé was particularly praised as 'terrific.'"
+      },
+      {
+        "name": "Meat Stop",
+        "location": "Shoreditch, Commercial Street (Commercial Tavern)",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Operating since 2014, now based in a Victorian pub called the Commercial Tavern in Shoreditch. Founded by Ben Page, it uses beef reared in Essex and aims to elevate fast food burgers. Described as a place where you go for the burgers specifically."
+      }
+    ]
+  },
+  {
+    "videoId": "S1e4DA61NoY",
+    "title": "Colin Farrell has his heart set on one thing… 🍔",
+    "published": "2026-11-28",
+    "restaurants": []
+  },
+  {
+    "videoId": "BcF5ObXoHRo",
+    "title": "Hard to believe this is the only Saudi Arabian restaurant in Europe…",
+    "published": "2026-11-26",
+    "restaurants": [
+      {
+        "name": "Hijazi Corner",
+        "location": "Old Marylebone Rd, London NW1 5RA",
+        "rating": 4.8,
+        "rating_out_of": 5,
+        "sentiment": "positive",
+        "notes": "Chef Ayman's Saudi Arabian restaurant featuring traditional recipes from his mother. Topjaw praised the flavoursome dishes including Kabsa Dam'ah, the communal dining experience, and authentic Saudi coffee service. First such restaurant in Britain and Europe."
+      }
+    ]
   }
 ]

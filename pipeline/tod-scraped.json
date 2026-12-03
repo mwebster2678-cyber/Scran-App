@@ -6620,5 +6620,53 @@
     "published": "2026-03-04",
     "restaurants": [],
     "noCaptions": true
+  },
+  {
+    "videoId": "2wFqb5CYC_I",
+    "title": "Trying the £35 strawberry tart in #glasgow #food #scotland #foodie",
+    "published": "2026-12-03",
+    "restaurants": []
+  },
+  {
+    "videoId": "rlRf1GBjVAA",
+    "title": "‘The owners face at the end’ 🥹🥹🥹 #polish #polishfood #london #supportlocal",
+    "published": "2026-12-01",
+    "restaurants": [
+      {
+        "name": "Polish Milk Bar (Agha's)",
+        "location": "London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "The first ever Polish milk bar in London, opened with community support through a GoFundMe campaign. Features authentic Polish dishes including hand-made dumplings from a 100-year-old family recipe, with affordable pricing (soup and main for £16.50). Tod was extremely enthusiastic about the food and the community spirit."
+      }
+    ]
+  },
+  {
+    "videoId": "L07_qSSTetA",
+    "title": "I TRIED THE OLDEST RESTAURANT IN THE WORLD!",
+    "published": "2026-11-29",
+    "restaurants": []
+  },
+  {
+    "videoId": "67otxvAZwGs",
+    "title": "Everything I ate in Abu Dhabi for a full day #abudhabi #uae #foodie #food AD",
+    "published": "2026-11-29",
+    "restaurants": []
+  },
+  {
+    "videoId": "L6LZEk8VGaM",
+    "title": "Hunting for the UK’s best Xmas dinner #xmas #christmas #london #food",
+    "published": "2026-11-26",
+    "restaurants": [
+      {
+        "name": "Darby's",
+        "location": "Under swimming pool",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Highly acclaimed restaurant run by Robin Gill known for using the whole animal. Featured Christmas special menu including Guinness braised beef shank pie with croissant dough, flamed scallops with garlic oil and beef broth glaze, caviar and creamy oyster sauce with seaweed dough, dry-aged steaks, whole duck with cinnamon and cranberries glaze, and suckling pig's head. Special offer: beef nuggets, oysters, beef shank pie and pint of Guinness for £35 during off-peak hours."
+      }
+    ]
   }
 ]

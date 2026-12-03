@@ -10870,5 +10870,376 @@
         "onScreenDiffers": false
       }
     ]
+  },
+  {
+    "videoId": "O9t75uMLYD8",
+    "title": "Oh no",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "Santa Maria",
+        "at": "0:04",
+        "kind": "receipt_or_packaging",
+        "matched": "Santa Maria"
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:08",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "Santa Maria",
+        "at": "0:08",
+        "kind": "receipt_or_packaging",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:12",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:16",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:20",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "SANTAMARIA",
+        "at": "0:28",
+        "kind": "receipt_or_packaging",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:32",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:36",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:40",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "Santa Maria",
+        "at": "0:40",
+        "kind": "receipt_or_packaging",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:44",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:48",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "NAPOLETANA",
+        "at": "0:52",
+        "kind": "sign",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Santa Maria",
+        "location": null,
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "Returned after 3 years following their initial negative feedback. They tried the pizza, describing it as pretty good with a fair 10-pound price, calling it a wonderful Neapolitan dish. Despite the tension from their earlier review, they were able to visit and give their own opinion.",
+        "originalName": "Santa Maria",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": "3cc7301decb2",
+        "area": "Ealing",
+        "address": null,
+        "verdict": "Pretty good pizza at a fair price, wonderful Neapolitan dish.",
+        "dishes": [
+          "pizza",
+          "Neapolitan pizza"
+        ],
+        "confident": false,
+        "why": "On-screen text shows 'Santa Maria' and 'NAPOLETANA' but the candidate 'Santa Maria, Ealing' has no address listed; the interaction suggests potential hostility but they still ate and reviewed the food.",
+        "moment": "0:03",
+        "candidates": [
+          {
+            "id": "1d62bf9d03e2",
+            "name": "Samaritans",
+            "address": "9b Station Road, BR2 0EY"
+          },
+          {
+            "id": "a9a68fc58f60",
+            "name": "Santa Maria del Sur",
+            "address": "129 Queenstown Rd, SW8 3RH"
+          },
+          {
+            "id": "3cc7301decb2",
+            "name": "Santa Maria, Ealing",
+            "address": ""
+          },
+          {
+            "id": "63957be14af2",
+            "name": "Hana Maria",
+            "address": "88 Stroud Green Rd, N4 3EN"
+          },
+          {
+            "id": "83e15dd0dbc1",
+            "name": "Maria Nata",
+            "address": "12 Jenner Avenue, W3 6EQ"
+          }
+        ],
+        "onScreen": "Santa Maria",
+        "onScreenAt": "0:04",
+        "onScreenDiffers": false
+      }
+    ]
+  },
+  {
+    "videoId": "bTvOZY5XxeM",
+    "title": "London’s most exciting new food opening",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "B.Penhale",
+        "at": "0:00",
+        "kind": "other",
+        "matched": "B. Penhale"
+      },
+      {
+        "text": "B.PENHALE",
+        "at": "0:08",
+        "kind": "sign",
+        "matched": null
+      },
+      {
+        "text": "B.PENHALE",
+        "at": "0:12",
+        "kind": "menu",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "B. Penhale",
+        "location": "Smithfield",
+        "rating": 8.8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice visited this new restaurant and praised its original, unique menu. They reviewed oysters, mock turtle soup, crab, sausages with gravy and Irish curry sauce very positively, though found the pie slightly less impressive than other dishes.",
+        "originalName": "B. Penhale",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Smithfield",
+        "address": null,
+        "moment": "0:00",
+        "verdict": "Exciting new restaurant with original, unique menu.",
+        "dishes": [
+          "Oysters",
+          "Mock turtle soup",
+          "Crab",
+          "Sausages with gravy and onion pillow",
+          "Irish curry sauce",
+          "Soda bread with Guinness treacle"
+        ],
+        "confident": false,
+        "why": "No candidate places provided; restaurant name and location unverified against external sources.",
+        "candidates": [],
+        "onScreen": "B.Penhale",
+        "onScreenAt": "0:00",
+        "onScreenDiffers": false
+      }
+    ]
+  },
+  {
+    "videoId": "f13OgO1qI60",
+    "title": "Is this London's best Christmas sandwich 🎄🥪 #food  #london",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "SARNIE SOCIAL",
+        "at": "0:16",
+        "kind": "other",
+        "matched": "Barny Social"
+      },
+      {
+        "text": "SUNNY SOCIAL",
+        "at": "0:16",
+        "kind": "other",
+        "matched": null
+      },
+      {
+        "text": "little story",
+        "at": "0:20",
+        "kind": "receipt_or_packaging",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Sarnie Social",
+        "location": "Islington",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Bite Twice reviewed their Christmas sandwich, finding it delicious with festive spices, crispy carrots, cranberry sauce and gravy. They said it tastes like Christmas dinner and called it 'a decent start' to finding the best Christmas sandwich in London, approving of it at £13.",
+        "originalName": "Barny Social",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "Islington",
+        "address": null,
+        "moment": "0:12",
+        "verdict": "Delicious Christmas sandwich, festive flavours, definitely worth trying.",
+        "dishes": [
+          "Christmas sandwich"
+        ],
+        "confident": false,
+        "why": "On-screen text shows conflicting names (SARNIE SOCIAL and SUNNY SOCIAL) and none of the candidate places match a sandwich shop called Barny/Sarnie Social in Islington; the correct name is unclear from the graphics. On screen at 0:16: \"SARNIE SOCIAL\" (The on-screen text \"SARNIE SOCIAL\" appears at 0:16 while they are arriving at and about to visit the place, and it's the actual correct name of the establishment (not \"Barny Social\" as heard in the audio).)",
+        "candidates": [
+          {
+            "id": "7018104a92c4",
+            "name": "Bar Social",
+            "address": "245 Lavender Hill, SW11 1JW"
+          },
+          {
+            "id": "50143888e2c1",
+            "name": "The Social",
+            "address": "21 Walm Lane, NW2 5SH"
+          },
+          {
+            "id": "ae0a876a0105",
+            "name": "The Social",
+            "address": "215 Haverstock Hill, NW3 4RB"
+          },
+          {
+            "id": "5a9c6dceaa98",
+            "name": "The Bombay Social",
+            "address": "44 High St, KT10 9QY"
+          },
+          {
+            "id": "1b19fea485eb",
+            "name": "Social",
+            "address": "Unit 10, Copeland Park, 133 Copeland Rd, SE15 3SN"
+          }
+        ],
+        "onScreen": "SARNIE SOCIAL",
+        "onScreenAt": "0:16",
+        "onScreenDiffers": true
+      }
+    ]
+  },
+  {
+    "videoId": "LfyZSNDvVgw",
+    "title": "Is this the best breakfast in London? 🍳🥓🧐",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "le Swine",
+        "at": "0:08",
+        "kind": "sign",
+        "matched": "The Swine"
+      },
+      {
+        "text": "Parlez Sports",
+        "at": "0:24",
+        "kind": "other",
+        "matched": null
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Le Swine",
+        "location": null,
+        "rating": 10,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice visited and gave their own opinions. They praised the exceptional breakfast with Gloucester Old Spot sausages, perfectly cooked bacon, crispy hashbrowns with homemade chipotle sauce, and outstanding black pudding. Gerry rated it 9/10, Paul 10/10, calling it one of the best breakfasts they've ever had.",
+        "originalName": "The Swine",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": "1b6e328c5439",
+        "area": null,
+        "address": null,
+        "verdict": "One of the best breakfasts in London; 9-10 out of 10.",
+        "dishes": [
+          "Breakfast with Gloucester Old Spot sausages",
+          "Fried eggs",
+          "Grilled tomatoes",
+          "Mushrooms",
+          "Beans",
+          "Toast",
+          "Hashbrowns with chipotle sauce",
+          "Black pudding",
+          "Bacon sandwich"
+        ],
+        "confident": true,
+        "why": "On-screen text confirms 'le Swine' and transcript clearly shows Bite Twice visited, ate, and gave detailed personal opinions throughout the video.",
+        "moment": "0:08",
+        "onScreen": "le Swine",
+        "onScreenAt": "0:08",
+        "onScreenDiffers": false
+      }
+    ]
+  },
+  {
+    "videoId": "dxbCt6Pdawo",
+    "title": "London’s best rotisserie chicken. Baguette",
+    "sponsored": false,
+    "graphics": [
+      {
+        "text": "NOBERTS",
+        "at": "0:16",
+        "kind": "receipt_or_packaging",
+        "matched": "<UNKNOWN>"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Noberts",
+        "location": "East Dulwich",
+        "rating": 8.4,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice reviewed their grilled chicken baguette sandwich (£13). The chicken is wonderfully seasoned and juicy, with crispy onions, lettuce, and vinaigrette-soaked salad on fresh, easy-to-eat bread. Rated as probably the best grilled chicken sandwich they've had in London.",
+        "originalName": "<UNKNOWN>",
+        "keep": true,
+        "reason": "own_review",
+        "placeId": null,
+        "area": "East Dulwich",
+        "address": null,
+        "verdict": "Best grilled chicken baguette sandwich in London.",
+        "dishes": [
+          "Grilled chicken baguette sandwich"
+        ],
+        "confident": true,
+        "why": "Bite Twice personally visited and gave their own detailed first-hand review of the sandwich, including taste, texture and comparison to French options.",
+        "onScreen": "NOBERTS",
+        "onScreenAt": "0:16",
+        "onScreenDiffers": false
+      }
+    ]
   }
 ]

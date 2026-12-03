@@ -322,6 +322,24 @@
         ],
         "sponsored": false,
         "at": 0
+      },
+      {
+        "videoId": "jtFMLPZIwZ4",
+        "videoTitle": "I Took Gordon Ramsay To My Favourite Restaurant in London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw describes it as one of their favourite restaurants in London. French-inspired bistro led by chef Elliot Hashtroudi, featuring rustic, seasonal, produce-led cooking with an ever-changing specials board and nose-to-tail cuisine.",
+        "verdict": "One of Topjaw's favourite London restaurants; excellent food.",
+        "dishes": [
+          "oysters",
+          "eel",
+          "brains",
+          "hearts",
+          "sweetbreads"
+        ],
+        "sponsored": false,
+        "at": 0
       }
     ],
     "bestRating": null,
@@ -380,6 +398,20 @@
         ],
         "sponsored": false,
         "at": 0
+      },
+      {
+        "videoId": "GZhzFYxtTgg",
+        "videoTitle": "Natty Can Cook wants to win the first Michelin Star for Caribbean food.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw recommended as most underrated spot. Food and drinks are excellent. They have jerk chicken and other Caribbean dishes with Trinidadian and Guyanese influences with similar DNA but different preparations.",
+        "verdict": "Underrated Caribbean spot with banging food and drinks.",
+        "dishes": [
+          "jerk chicken"
+        ],
+        "sponsored": false,
+        "at": 29
       }
     ],
     "bestRating": null,
@@ -1299,10 +1331,29 @@
         ],
         "sponsored": false,
         "at": 0
+      },
+      {
+        "videoId": "5qBWFUxFtqY",
+        "videoTitle": "London’s Best Thai Restaurant with Niall Horan",
+        "rating": 10,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Topjaw took Niall Horan to this Thai restaurant hidden on the first floor above a food court. It has a Michelin Bib Gourmand award for exceptional cooking at reasonable price. They ordered the Deep South Menu and other dishes including seabass.",
+        "verdict": "One of London's best Thai restaurants, beef massaman curry a masterpiece.",
+        "dishes": [
+          "Deep South Menu",
+          "Beef Massaman Curry",
+          "Khua Kling Muu",
+          "Morning Glory",
+          "Glass Noodles",
+          "Seabass"
+        ],
+        "sponsored": false,
+        "at": 17
       }
     ],
-    "bestRating": null,
-    "bestRatingOutOf": null
+    "bestRating": 10,
+    "bestRatingOutOf": 10
   },
   {
     "name": "Josephine Bouchon",
@@ -3316,6 +3367,18 @@
         ],
         "sponsored": false,
         "at": 0
+      },
+      {
+        "videoId": "biiLudgAQN4",
+        "videoTitle": "You could easily walk past this place and never know the magic that lies within.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw describes it as one of their favourite meals of the year. The video emphasizes it's a place easily walked past that holds special magic within.",
+        "verdict": "One of Topjaw's favourite meals of the year.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
       }
     ],
     "bestRating": null,
@@ -3738,6 +3801,20 @@
         ],
         "sponsored": false,
         "at": 44
+      },
+      {
+        "videoId": "en-GHKs7YS4",
+        "videoTitle": "Gemma Chan with her Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw reviews this as the best price, with four xiaolongbao for £6.50, describing them as probably humanity's best invention in the field of food.",
+        "verdict": "Best price, exceptional xiaolongbao value.",
+        "dishes": [
+          "xiaolongbao"
+        ],
+        "sponsored": false,
+        "at": null
       }
     ],
     "bestRating": null,
@@ -5057,5 +5134,1320 @@
     ],
     "bestRating": null,
     "bestRatingOutOf": null
+  },
+  {
+    "name": "Dish",
+    "location": null,
+    "lat": 51.40316,
+    "lon": -0.34379,
+    "placeId": "45ab76af9c45",
+    "mentions": [
+      {
+        "videoId": "JbmuPE8LkW4",
+        "videoTitle": "Making Angela Hartnett laugh like this is one of the best experiences of my life 😂😂😂",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Angela Hartnett's Michelin-starred restaurant. Topjaw visited to promote their Michelin star show and had a great day filming together.",
+        "verdict": "Great day filming with Angela Hartnett.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Donia",
+    "location": "Soho",
+    "lat": 51.51255,
+    "lon": -0.1389,
+    "placeId": "dafcbe494ce6",
+    "mentions": [
+      {
+        "videoId": "JrB10PPRToM",
+        "videoTitle": "I Took Angela Hartnett To My Favourite London Restaurant",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw took Michelin-starred chef Angela Hartnett to Donia to introduce her to Filipino cuisine. Angela was impressed with the bright, bold flavors and sophisticated sauces, calling it her favorite food.",
+        "verdict": "Angela Hartnett approved; bright, bold flavors impressed.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 32
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Horses",
+    "location": "Clerkenwell",
+    "lat": 51.5230227,
+    "lon": -0.1093235,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "u8TJzE0OJp8",
+        "videoTitle": "Warning; do not go to this pub...",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Newest pub from the team behind Fat Badger, The Hero, The Pelican, and The Hart. Exceptional seafood-focused menu. Creator describes it as their favourite from this pub group, praising the food quality—nothing overcooked, oversalted, or too greasy.",
+        "verdict": "Exceptional seafood menu; favourite from this pub group.",
+        "dishes": [
+          "Mackerel & Horseradish",
+          "Fillet o' Fish",
+          "John Dory with Peppercorn Sauce",
+          "The Peas",
+          "Fish Pie with Hot Sauce & Langoustine Bisque",
+          "Onglet Steak & Shallots"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Drapers Arms",
+    "location": "Islington",
+    "lat": 51.54048,
+    "lon": -0.10845,
+    "placeId": "1af2336dbe5b",
+    "mentions": [
+      {
+        "videoId": "s2GTovXF-O8",
+        "videoTitle": "Trouble booking a festive group table? I’ve got you. 5 perfect spots, with space! 🍻🎄🍾",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Gastropub-style food with top notch quality, huge wine list, great for long dinners.",
+        "verdict": "Top notch quality, huge wine list, great for groups.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Darjeeling Express",
+    "location": null,
+    "lat": 51.5113,
+    "lon": -0.13279,
+    "placeId": "f78a045aa362",
+    "mentions": [
+      {
+        "videoId": "s2GTovXF-O8",
+        "videoTitle": "Trouble booking a festive group table? I’ve got you. 5 perfect spots, with space! 🍻🎄🍾",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Moved to a bigger space with lots of capacity. Features Christmas chicken chaap curry, prawn malai curry, and kosha mangsho.",
+        "verdict": "Bigger space with great capacity for festive group dining.",
+        "dishes": [
+          "Christmas chicken chaap curry",
+          "prawn malai curry",
+          "kosha mangsho"
+        ],
+        "sponsored": false,
+        "at": null
+      },
+      {
+        "videoId": "c2BhQqrQyfo",
+        "videoTitle": "Asma Khan cooks the food of Kolkata & her Mughlai family heritage. A ‘curry house’ this spot is not.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visits this restaurant run by Asma Khan to explore the food of Kolkata and Mughlai family heritage. The video describes it as a tribute to the women across India who preserved family recipes, and emphasizes it is not a typical curry house.",
+        "verdict": "Beautiful tribute to Indian women and family recipes.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      },
+      {
+        "videoId": "ecL1QPZG7Hw",
+        "videoTitle": "London is lucky to have Asma Khan’s Darjeeling Express. Authentic Indian home cooking.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw reviewed Asma Khan's authentic Indian home cooking restaurant. Loved multiple dishes including Prawn Malaikari, Kosha Mangsho, Chicken Chaap, Badami Banian, Matira Curry, Chicken Butter Masala Toastie, and Pan Fried Momos.",
+        "verdict": "Authentic Indian home cooking, excellent dishes.",
+        "dishes": [
+          "Prawn Malaikari",
+          "Kosha Mangsho",
+          "Chicken Chaap",
+          "Badami Banian",
+          "Matira Curry",
+          "Chicken Butter Masala Toastie",
+          "Pan Fried Momos"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Hound",
+    "location": "Chiswick",
+    "lat": 51.49282,
+    "lon": -0.25683,
+    "placeId": "27055129557c",
+    "mentions": [
+      {
+        "videoId": "s2GTovXF-O8",
+        "videoTitle": "Trouble booking a festive group table? I’ve got you. 5 perfect spots, with space! 🍻🎄🍾",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "British pub classic with warm and welcoming service. Great beer selection and cocktails comparable to cocktail bars. Has a dartboard.",
+        "verdict": "Warm welcome, great beer and cocktails, fun atmosphere.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Drapers Arms",
+    "location": "Ladywell Grove",
+    "lat": 51.51176,
+    "lon": -0.30514,
+    "placeId": "4dfb00745cd5",
+    "mentions": [
+      {
+        "videoId": "s2GTovXF-O8",
+        "videoTitle": "Trouble booking a festive group table? I’ve got you. 5 perfect spots, with space! 🍻🎄🍾",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Afghan recipes meet Texas barbecue. Outstanding brisket. Seating inside with large covered and heated outdoor area.",
+        "verdict": "Outstanding brisket, great for groups with outdoor space.",
+        "dishes": [
+          "brisket",
+          "braised lamb shoulder"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "A. Wong",
+    "location": null,
+    "lat": 51.49296,
+    "lon": -0.14062,
+    "placeId": "eaa8992f1269",
+    "mentions": [
+      {
+        "videoId": "en-GHKs7YS4",
+        "videoTitle": "Gemma Chan with her Best of #London",
+        "rating": 10,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Topjaw was taken to this restaurant and reviews it as the best in London. They had a 10-course dim sum lunch with unexpected, delicious dishes including a dessert that looks like mahjong tiles.",
+        "verdict": "Best restaurant in London with outstanding dim sum.",
+        "dishes": [
+          "10-course dim sum lunch"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": 10,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Le Swine",
+    "location": null,
+    "lat": 51.46521,
+    "lon": -0.26224,
+    "placeId": "1b6e328c5439",
+    "mentions": [
+      {
+        "videoId": "en-GHKs7YS4",
+        "videoTitle": "Gemma Chan with her Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw reviews this place as known for their great bacon sandwich, worth standing in line for.",
+        "verdict": "Best bacon sandwich, worth queuing for.",
+        "dishes": [
+          "bacon sandwich"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Sushisamba",
+    "location": null,
+    "lat": 51.51633,
+    "lon": -0.08111,
+    "placeId": "e7331102f456",
+    "mentions": [
+      {
+        "videoId": "en-GHKs7YS4",
+        "videoTitle": "Gemma Chan with her Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw reviews this as the best date in London with a pleasant, romantic and calm atmosphere that is not pretentious.",
+        "verdict": "Best date spot, romantic, calm, unpretentious.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Speedboat Bar",
+    "location": "Soho",
+    "lat": 51.51116,
+    "lon": -0.13271,
+    "placeId": "5122baae3ac8",
+    "mentions": [
+      {
+        "videoId": "rznMG28ZuBI",
+        "videoTitle": "Declaring war on google reviews, one mindless rating at a time.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw highly praised the Bangkok-style Thai-Chinese cuisine (Yaowarat Street style), defending it against a negative one-star review. He highlighted the complex, flavorful dishes and authentic textures.",
+        "verdict": "Incredible Bangkok-style Thai cuisine defending against bad Google review.",
+        "dishes": [
+          "Prawn Ceviche",
+          "Sweetcorn Fritters",
+          "Crispy Pork with Prik Nam Som",
+          "Tom Yam Mama Noodles with Squid, Pork & Prawn",
+          "Crispy Egg Noodles",
+          "Seafood with Chilli Jam",
+          "Minced Beef with Holy Basil",
+          "Fried Eggs",
+          "Beer Tower"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Karibuni Zanzibar",
+    "location": "Barking",
+    "lat": 51.5361846,
+    "lon": 0.0769535,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "59hRoXClRNY",
+        "videoTitle": "The first in our series of lobbing darts at the map, to then try and find that cuisine in London.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and was genuinely impressed with the authentic Zanzibar cuisine. He praised the owner Salem and particularly the lamb biryani.",
+        "verdict": "Genuine discovery with impressive authentic Zanzibar cuisine.",
+        "dishes": [
+          "lamb biryani",
+          "grilled chicken",
+          "urojo soup",
+          "chapati"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Sasa Sushi",
+    "location": "St John St",
+    "lat": 51.53013,
+    "lon": -0.10516,
+    "placeId": "0c5b17617aaa",
+    "mentions": [
+      {
+        "videoId": "_EKxnPRcQUA",
+        "videoTitle": "Father & son working together to serve delicious Japanese cuisine for quite unbelievable value.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Father and son serving delicious Japanese cuisine for unbelievable value.",
+        "verdict": "Excellent value Japanese cuisine run by father and son.",
+        "dishes": [],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Saawaros",
+    "location": null,
+    "lat": 51.4974008,
+    "lon": -0.1039203,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "Bi6ZoveuF6I",
+        "videoTitle": "Everyone’s gonna be talking about Saawaros. Phenomenal Thai food in a hidden space.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw reviews phenomenal Thai food in a hidden space with essential dishes including Thai dressed oyster, chicken toast & satay dip, fish sauce caramel glazed XL wings, Northern Thai beef tartare, Thai herb dressed crispy egg salad, crispy pork belly with wok-fried garlic & chilli, and pad krapao glazed beef short rib.",
+        "verdict": "Phenomenal Thai food in a hidden space.",
+        "dishes": [
+          "Thai dressed oyster",
+          "Chicken toast & satay dip",
+          "Fish sauce caramel glazed XL wings",
+          "Northern Thai beef tartare",
+          "Thai herb dressed crispy egg salad",
+          "Crispy pork belly, wok-fried garlic & chilli",
+          "Pad krapao glazed beef short rib"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Aphrodite Taverna",
+    "location": null,
+    "lat": 51.51418,
+    "lon": -0.19378,
+    "placeId": "b786927fc9fd",
+    "mentions": [
+      {
+        "videoId": "Z8ivg4lfdpQ",
+        "videoTitle": "Probably the most embarrassed I’ve ever felt while filming…",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Pantelis himself serves big portions of Greek classics. The creator felt embarrassed while filming there but describes it as a wonderful spot.",
+        "verdict": "Wonderful spot with big portions of Greek classics.",
+        "dishes": [
+          "Greek classics"
+        ],
+        "sponsored": false,
+        "at": null
+      },
+      {
+        "videoId": "LbgMY6Xu2jI",
+        "videoTitle": "London’s Best Food Deliveries: Where Chefs Eat",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Tom Aikens' recommended delivery order. Topjaw visited, tried multiple dishes including halloumi, moussaka, and whole grilled sea bass. Greek taverna established 31 years ago with authentic atmosphere.",
+        "verdict": "Excellent authentic Greek classics and warm atmosphere.",
+        "dishes": [
+          "Halloumi",
+          "Moussaka",
+          "Whole grilled sea bass",
+          "Taramosalata",
+          "Tzatziki",
+          "Radish"
+        ],
+        "sponsored": true,
+        "at": 54
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Red Lion and Sun",
+    "location": null,
+    "lat": 51.57261,
+    "lon": -0.14996,
+    "placeId": "b776c3fea342",
+    "mentions": [
+      {
+        "videoId": "zAjWz5f4Ivs",
+        "videoTitle": "Show me another pub that’s producing food as exceptional as The Red Lion & Sun.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Run by Heath for 20 years with meticulous attention to detail. Topjaw recommends the Sticky Iberico Pork Ribs, Beef cheek Pancetta & Bone Marrow Pie, and Chicken Schnitzel.",
+        "verdict": "Exceptional food, proper publican with keen eye for detail.",
+        "dishes": [
+          "Sticky Iberico Pork Ribs",
+          "Beef cheek, Pancetta & Bone Marrow Pie",
+          "Chicken Schnitzel",
+          "Frozen Margs"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Triple Hot Spicy - Indonesian Street Food",
+    "location": "Strutton Ground, SW1P 2HP",
+    "lat": 51.497092099999996,
+    "lon": -0.13397399999999998,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "cRZdl4skg9E",
+        "videoTitle": "📍 Triple Hot Spicy, 20 Strutton Ground, London, SW1P 2HP",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and praised the food. The owner explained customers fall in love with his cooking once they try it.",
+        "verdict": "Beef rendang, ayam penet, and soto are outstanding.",
+        "dishes": [
+          "Beef rendang curry",
+          "Ayam penet (Fried Chicken Mango Chilli)",
+          "Soto (Chicken and rice soup)"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Legare",
+    "location": "Tower Bridge",
+    "lat": 51.50348,
+    "lon": -0.07382,
+    "placeId": "5863d7363e50",
+    "mentions": [
+      {
+        "videoId": "pu2NQApezCg",
+        "videoTitle": "I Took Chef Adam Byatt to 3 Italian Restaurants in London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "Topjaw's contemporary choice for the trio of Italian restaurants. Adam Byatt was taken here as the first stop to review this contemporary Italian approach.",
+        "verdict": "Contemporary Italian restaurant visited with chef Adam Byatt.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 33
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Osteria Angelina",
+    "location": "London",
+    "lat": 51.52186,
+    "lon": -0.07755,
+    "placeId": "36f48fb0b65e",
+    "mentions": [
+      {
+        "videoId": "pu2NQApezCg",
+        "videoTitle": "I Took Chef Adam Byatt to 3 Italian Restaurants in London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "Described as the wildcard option among the three very different approaches to Italian food. Adam Byatt was taken here as the second stop.",
+        "verdict": "Wildcard Italian restaurant with unconventional approach visited together.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 412
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "2 Veneti",
+    "location": "London",
+    "lat": 51.51685,
+    "lon": -0.14674,
+    "placeId": "80d5fe49f6c8",
+    "mentions": [
+      {
+        "videoId": "pu2NQApezCg",
+        "videoTitle": "I Took Chef Adam Byatt to 3 Italian Restaurants in London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "mixed",
+        "notes": "Traditional Italian restaurant chosen as the more traditional approach to Italian cuisine. Adam Byatt was taken here as the final stop.",
+        "verdict": "Traditional Venetian cuisine restaurant visited as final stop.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 854
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Kismet",
+    "location": "Bedale Street, SE1",
+    "lat": 51.5054783,
+    "lon": -0.08989219999999999,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "tyNzSJqeAzQ",
+        "videoTitle": "Kismet is bringing the magic of Istanbul’s meyhane culture to London.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Turkish meyhane bringing Istanbul's culture to London with slow smoked kebabs and generous feasting. Run by Chef Keiran and Dom Hamdy.",
+        "verdict": "Turkish meyhane with slow smoked kebabs, generous feasting.",
+        "dishes": [
+          "slow smoked kebabs"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Oudh 1722",
+    "location": "Borough",
+    "lat": 51.5041191,
+    "lon": -0.0949719,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "p_qPH5WAoUs",
+        "videoTitle": "London has a new Indian restaurant… and this one’s different.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Chef Atkar Islam's new Indian restaurant following his 2 Michelin Star success at Opheem in Birmingham. Topjaw recommends the poppadoms, Malai murgh, Lasooni jinga, and the Gulnar curry.",
+        "verdict": "New Indian restaurant with essential dishes.",
+        "dishes": [
+          "poppadoms",
+          "Malai murgh",
+          "Lasooni jinga",
+          "Gulnar curry"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Tao Tao Ju",
+    "location": null,
+    "lat": 51.51149,
+    "lon": -0.13068,
+    "placeId": "ea5ddc375027",
+    "mentions": [
+      {
+        "videoId": "LbgMY6Xu2jI",
+        "videoTitle": "London’s Best Food Deliveries: Where Chefs Eat",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Knox Majozi's favourite takeaway. Topjaw visited for first time and tried handmade dim sum including xiaolongbao, har gow, siu mai, char siu buns, XO turnip paste, and cheung fun. Opened in 2011 by Knox's parents.",
+        "verdict": "Exceptional handmade dim sum, some of the best in London.",
+        "dishes": [
+          "Xiaolongbao (soup dumplings)",
+          "Har gow (prawn dumplings)",
+          "Siu mai",
+          "Char siu buns",
+          "XO turnip paste",
+          "Cheung fun with dough stick"
+        ],
+        "sponsored": true,
+        "at": 286
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Chelo",
+    "location": null,
+    "lat": 51.52756,
+    "lon": -0.18947,
+    "placeId": "dde9aaa00ef8",
+    "mentions": [
+      {
+        "videoId": "LbgMY6Xu2jI",
+        "videoTitle": "London’s Best Food Deliveries: Where Chefs Eat",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Kavi Thakrar's choice for best delivery meal. Topjaw visited and ate Persian classics including Olivier salad, smoked aubergine, tahchin rice bake, koobideh kebabs, and lamb shoulder dishes. Run by Amir. Authentic Iranian preparation methods.",
+        "verdict": "Fantastic Persian food with authentic Iranian preparation methods.",
+        "dishes": [
+          "Olivier salad",
+          "Smoked aubergine",
+          "Tahchin (saffron rice bake)",
+          "Koobideh kebabs",
+          "Lamb shoulder",
+          "Lamb breast"
+        ],
+        "sponsored": true,
+        "at": 467
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Bab al-Yemen",
+    "location": "Fulham",
+    "lat": 51.485537699999995,
+    "lon": -0.2027785,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "LbgMY6Xu2jI",
+        "videoTitle": "London’s Best Food Deliveries: Where Chefs Eat",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "AJ Tracey's choice for meal-for-life. Topjaw visited and tried Yemeni cuisine including lamb soup, lamb over rice (mandi), fahsah meat stew (£13), Yemeni shakshuka, lamb zubaran, and muzhbac bread. Offers both table and floor seating.",
+        "verdict": "Authentic Yemeni food with excellent value and passionate approach.",
+        "dishes": [
+          "Lamb soup",
+          "Mandi (lamb over rice)",
+          "Fahsah (lamb meat stew)",
+          "Yemeni shakshuka",
+          "Lamb zubaran",
+          "Muzhbac (bread stuffed with vegetables)"
+        ],
+        "sponsored": true,
+        "at": 699
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Kiln",
+    "location": null,
+    "lat": 51.51132,
+    "lon": -0.13609,
+    "placeId": "90842ba5a7e6",
+    "mentions": [
+      {
+        "videoId": "B52dc8FpYLQ",
+        "videoTitle": "@NiallHoran likes eating so much, he’s written an album about it. Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Niall loves the smoky flavor of coals and the vibe. He appreciates that it's not too big and recalls it being a hot restaurant when he first went there.",
+        "verdict": "Loves the smoky flavor and intimate vibe.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 0
+      },
+      {
+        "videoId": "tjqkR29PD_k",
+        "videoTitle": "DAVE FRANCO’S: Best Restaurants In The World",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw has eaten at Kiln and loves it. They praise the excellent chicken, pork noodles, and especially the crab clay pot noodles at around £9, which they consider exceptional value.",
+        "verdict": "Incredible value with delicious chicken and noodles.",
+        "dishes": [
+          "chicken",
+          "pork noodles",
+          "crab clay pot noodles"
+        ],
+        "sponsored": false,
+        "at": 57
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Sexy Fish",
+    "location": null,
+    "lat": 51.50925,
+    "lon": -0.14439,
+    "placeId": "6ca3ffe5ed71",
+    "mentions": [
+      {
+        "videoId": "B52dc8FpYLQ",
+        "videoTitle": "@NiallHoran likes eating so much, he’s written an album about it. Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "negative",
+        "notes": "Niall considers this the most overrated restaurant in London. He went for a work dinner and didn't feel it was sexy or fishy.",
+        "verdict": "Most overrated in London; disappointing.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 30
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Cow",
+    "location": null,
+    "lat": 51.51918,
+    "lon": -0.19536,
+    "placeId": "c89cf58f2c11",
+    "mentions": [
+      {
+        "videoId": "B52dc8FpYLQ",
+        "videoTitle": "@NiallHoran likes eating so much, he’s written an album about it. Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Niall's favorite bottle pub. It's old school with tankards hanging from the roof and circus vibes. They do amazing Guinness, prawns, seafood tower, and crab spaghetti.",
+        "verdict": "Best bottle pub; old school charm with great seafood.",
+        "dishes": [
+          "pint of Guinness",
+          "pint of prawns",
+          "seafood tower",
+          "crab spaghetti"
+        ],
+        "sponsored": false,
+        "at": 64
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Maureen's Kitchen",
+    "location": "Brixton",
+    "lat": 51.45886,
+    "lon": -0.10965,
+    "placeId": "3090b2a06fee",
+    "mentions": [
+      {
+        "videoId": "B52dc8FpYLQ",
+        "videoTitle": "@NiallHoran likes eating so much, he’s written an album about it. Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "A jerk chicken place operating from someone's backyard. Niall is desperate to try it and appreciates the old school, mom and pop concept.",
+        "verdict": "Desperate to try; old school jerk chicken.",
+        "dishes": [
+          "jerk chicken"
+        ],
+        "sponsored": false,
+        "at": 111
+      },
+      {
+        "videoId": "MmIq0UCHf_I",
+        "videoTitle": "London’s best Caribbean food is a Brixton garden BBQ & we’re all invited, Maureen you’re fantastic.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited this legendary Caribbean food spot operating from a house garden and praised it as some of the best Caribbean food in London. He highlighted the excellent quality and value across multiple dishes.",
+        "verdict": "Some of London's best Caribbean food, outstanding value.",
+        "dishes": [
+          "Fried Chicken",
+          "Curried Goat",
+          "Stewed Chicken",
+          "Pepper Steak",
+          "Jerk Chicken",
+          "BBQ Oxtail",
+          "Mac & Cheese",
+          "Rice & Peas"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Ivy",
+    "location": null,
+    "lat": 51.51302,
+    "lon": -0.1284,
+    "placeId": "87b144635fbf",
+    "mentions": [
+      {
+        "videoId": "B52dc8FpYLQ",
+        "videoTitle": "@NiallHoran likes eating so much, he’s written an album about it. Best of #London",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "negative",
+        "notes": "Niall identifies this as the worst tourist trap in London.",
+        "verdict": "Worst tourist trap in London.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 137
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Claridge's Bakery",
+    "location": "Mayfair",
+    "lat": 51.512374699999995,
+    "lon": -0.14726799999999998,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "07-2arHKARc",
+        "videoTitle": "36 HOURS IN CLARIDGE'S HOTEL - Access All Areas Tour",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited the bakery at Claridge's and sampled their classic British baked goods including Belgian buns with and without raisins, Marmite cheese cakes with seeds and fennel, and French fancies. He praised the quality and balance of flavors throughout.",
+        "verdict": "Excellent classic British baked goods with outstanding balance.",
+        "dishes": [
+          "Belgian buns",
+          "Marmite cheese cakes",
+          "French fancies"
+        ],
+        "sponsored": false,
+        "at": 109
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Dante Mayfair",
+    "location": "Mayfair",
+    "lat": 51.51245,
+    "lon": -0.14802,
+    "placeId": "b2d2a08ad98d",
+    "mentions": [
+      {
+        "videoId": "07-2arHKARc",
+        "videoTitle": "36 HOURS IN CLARIDGE'S HOTEL - Access All Areas Tour",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw dined at Dante, Claridge's restaurant, which collaborated with Dante from New York. He praised the standout dishes including tuna sashimi, veal Milanese, and buttery truffle pasta, noting that hotel restaurants rarely have such remarkably good food.",
+        "verdict": "Remarkably good food for a hotel restaurant; standouts excellent.",
+        "dishes": [
+          "Tuna sashimi",
+          "Veal Milanese",
+          "Truffle pasta"
+        ],
+        "sponsored": false,
+        "at": 1029
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Short Road Pizza",
+    "location": null,
+    "lat": 51.5247014,
+    "lon": -0.055121699999999996,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "bW4T9Ns2oXM",
+        "videoTitle": "London, there’s a new pizza in town and it’s a GOOD ONE…",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and personally reviewed the pizza. He praised the crispy base, individually dressed squares with no bad bites, and tried multiple pizzas including Marinara, hot pep Darren style, and 'nduja honey ricotta.",
+        "verdict": "Fantastic crispy pizza, every bite is carefully dressed.",
+        "dishes": [
+          "Marinara",
+          "Hot pep Darren style pizza",
+          "'nduja honey pizza with lemon zest ricotta"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Mexican Seoul",
+    "location": "Bow Wharf, Grove Rd, E3",
+    "lat": 51.53209,
+    "lon": -0.04131,
+    "placeId": "227f6701c606",
+    "mentions": [
+      {
+        "videoId": "n89Ny0k4E-o",
+        "videoTitle": "Mexican Seoul serves award-winning dishes inspired by the flavours of South Korea & Mexico.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and reviewed Mexican Seoul's award-winning Korean-Mexican fusion wings. Owner Ashley quit his job after winning second place at Wingfest. Topjaw tasted multiple wing dishes and praised them, particularly the gochujang wings as \"really exceptional.\"",
+        "verdict": "Exceptional gochujang wings; crispy, juicy chicken. Very good.",
+        "dishes": [
+          "Gochu-Gang Wings",
+          "Soy Garlic Butter Wings",
+          "Honey Buffalo Wings",
+          "Ensenada Fish Tacos",
+          "Kimchi Burger"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Delizie D'Italia",
+    "location": "Pimlico",
+    "lat": 51.48801,
+    "lon": -0.14065,
+    "placeId": "3ba84fe7e735",
+    "mentions": [
+      {
+        "videoId": "xlp3EQr5hv8",
+        "videoTitle": "This type of place makes London what it is and should be protected at all costs. 🙏",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited this authentic Italian deli operating for 36 years and praised its chunky packed sandwiches, pistachio cannoli, and meatball sandwich at great value (£9). He appreciates the consistency and passionate staff who care for their locals.",
+        "verdict": "Excellent deli with great value sandwiches and consistent quality.",
+        "dishes": [
+          "pistachio cannoli",
+          "meatball sandwich",
+          "mortadella, artichoke, rocket on focaccia"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "LIU Xiaomian 刘小面",
+    "location": "Marylebone",
+    "lat": 51.52007,
+    "lon": -0.1461,
+    "placeId": "f02c7222c0ad",
+    "mentions": [
+      {
+        "videoId": "wnDSkveFKCs",
+        "videoTitle": "Hidden below The Jackalope pub in Marylebone you’ll find the delicious flavours of Chongqing.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Hidden on the lower ground floor of The Jackalope pub. Founded by Charlene and Linda, two women from Chongqing who met online and initially served food at Brick Lane Market before getting a residency at The Jackalope. Topjaw praised the authentic Chongqing flavours, handmade wontons with complex broth, thick glass noodles with great texture, and generous portions at £10-15 per dish.",
+        "verdict": "Authentic Chongqing cuisine with amazing texture and flavour.",
+        "dishes": [
+          "Numbing Wontons",
+          "Hot & Sour Glass Noodles with Pork",
+          "Chongqing Xiaomian with Pork & Chickpea"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Kebab Queen",
+    "location": "Mercer Walk, WC2H 9FA",
+    "lat": 51.51309,
+    "lon": -0.12589,
+    "placeId": "328d446d688a",
+    "mentions": [
+      {
+        "videoId": "OgzCZHeltbs",
+        "videoTitle": "Would you eat with your hands straight off the counter? It's liberating tbh.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited this speak-easy style counter restaurant where food is served directly on a heated counter to eat with hands. He praised dishes including butter flatbread with 28-day dry-aged lamb, rolled zucchini flowers, 13-hour slow cooked ox cheek dumplings, and monkfish tail wrapped in chicken skin, describing the experience as playful and interactive.",
+        "verdict": "Aggressively delicious fine dining kebab, counter service only.",
+        "dishes": [
+          "Butter flatbread with 28-day dry-aged lamb",
+          "Rolled zucchini flowers",
+          "13-hour slow cooked ox cheek in Turkish dumpling",
+          "Monkfish tail wrapped in chicken skin"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Teal by Sally Abé",
+    "location": "Wilton Way, E8",
+    "lat": 51.545540599999995,
+    "lon": -0.06111200000000001,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "chx5-AyWjTU",
+        "videoTitle": "British food is bad? Reinventing iconic classic British dishes - the brand new Teal open now!",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "",
+        "verdict": null,
+        "dishes": [],
+        "sponsored": false,
+        "at": 6
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "ALTA Kingly Court",
+    "location": "Soho",
+    "lat": 51.51273,
+    "lon": -0.13893,
+    "placeId": "5c4dd19a73f0",
+    "mentions": [
+      {
+        "videoId": "857hc8Xy6F0",
+        "videoTitle": "No patatas bravas here… Open fire cooking at ALTA, celebrating the food of Spain.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and reviewed this Spanish restaurant in detail. Chef Rob brings Mediterranean expertise from 10 years in Spain and experience at El Bulli. High energy open fire cooking featuring squid sagatelli, cured cecina, venison with beetroot sauce, cheese doughnuts with spicy honey, chistorra sausage, and muhammara.",
+        "verdict": "Phenomenal Spanish restaurant with exceptional dishes.",
+        "dishes": [
+          "squid sagatelli",
+          "cecina",
+          "venison with beetroot sauce",
+          "cheese doughnuts with spicy honey",
+          "chistorra sausage",
+          "muhammara"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Experimental Cocktail Club",
+    "location": "London",
+    "lat": 51.51189,
+    "lon": -0.13111,
+    "placeId": "1e52d849b4e7",
+    "mentions": [
+      {
+        "videoId": "n8cVZC6LLQc",
+        "videoTitle": "London’s best cocktail bars? Here’s a bunch to add to your list. They’ll take good care of you. 🍸",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw likes the speakeasy-style entrance with a bouncer outside and praises the cocktails and atmosphere.",
+        "verdict": "Great cocktails, speakeasy style entrance very appealing.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 21
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Stone Nest",
+    "location": "Chinatown",
+    "lat": 51.51299,
+    "lon": -0.12938,
+    "placeId": "0cb5455f128f",
+    "mentions": [
+      {
+        "videoId": "n8cVZC6LLQc",
+        "videoTitle": "London’s best cocktail bars? Here’s a bunch to add to your list. They’ll take good care of you. 🍸",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw endorsed it for cocktails and dancing, mentioning the red room (Painter's Room) with beautiful martini options.",
+        "verdict": "Great for cocktails and dancing, beautiful martinis.",
+        "dishes": [
+          "martini"
+        ],
+        "sponsored": false,
+        "at": 38
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Elementary",
+    "location": "London",
+    "lat": 51.52512,
+    "lon": -0.0914,
+    "placeId": "fdb819694037",
+    "mentions": [
+      {
+        "videoId": "n8cVZC6LLQc",
+        "videoTitle": "London’s best cocktail bars? Here’s a bunch to add to your list. They’ll take good care of you. 🍸",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw praised the bold and innovative cocktails, noting something new each visit, with a sultry and cozy atmosphere.",
+        "verdict": "Bold, innovative cocktails always new, sultry atmosphere.",
+        "dishes": [],
+        "sponsored": false,
+        "at": 68
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Berenjak Soho",
+    "location": "Soho",
+    "lat": 51.513,
+    "lon": -0.13073,
+    "placeId": "67c828369322",
+    "mentions": [
+      {
+        "videoId": "0ZhGASMFynU",
+        "videoTitle": "The feasting at Berenjak is exceptional, every time. Koobideh that will live in your head forever.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw describes the feasting as exceptional and the koobideh as unforgettable. They consider it one of their favourites and question whether there's a better Persian restaurant in London.",
+        "verdict": "Exceptional feasting and koobideh that lives in your head.",
+        "dishes": [
+          "Koobideh"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "The Dover",
+    "location": "Mayfair",
+    "lat": 51.50889,
+    "lon": -0.14299,
+    "placeId": "eb73c7d04e5a",
+    "mentions": [
+      {
+        "videoId": "7gzXsa7iFGU",
+        "videoTitle": "After 10 years as COO of Soho House, Martin felt it was finally time for him to do his own thing.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited and tasted multiple dishes. Founder Martin, former COO of Soho House, opened this Italian/New York comfort food restaurant 2 years ago with emphasis on traditional hospitality and bespoke design.",
+        "verdict": "Sumptuous, romantic, flawless hospitality with excellent food.",
+        "dishes": [
+          "spaghetti meatballs",
+          "prawn cocktail",
+          "beef arrosto",
+          "New York hot dog"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Six by Nico",
+    "location": null,
+    "lat": 51.51915,
+    "lon": -0.13554,
+    "placeId": "a9c01d2ddb2b",
+    "mentions": [
+      {
+        "videoId": "GZhzFYxtTgg",
+        "videoTitle": "Natty Can Cook wants to win the first Michelin Star for Caribbean food.",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Topjaw visited for a date night and found it's 10 courses, not 6. Strong gin cocktails served one per course.",
+        "verdict": "10 courses, strong cocktails, interesting concept.",
+        "dishes": [
+          "gin cocktails"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Meat Stop - Shoreditch",
+    "location": "Shoreditch",
+    "lat": 51.5216499,
+    "lon": -0.0756797,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "p3Pm1NtNH9E",
+        "videoTitle": "I Think I've Found London's New Best Burger",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Operating since 2014, now based as a kitchen residency in the Commercial Tavern Victorian pub in Shoreditch. Founded by Ben Page, uses beef reared in Essex. Topjaw tried multiple burgers including classic, PB&J, Trouble, and Blue Magic, with high praise for the balance and burger sauce.",
+        "verdict": "Classic burgers with excellent sauce and thoughtful balance.",
+        "dishes": [
+          "Car Boot classic burger",
+          "Original Nutter with peanut butter",
+          "Trouble with bacon, cheese and jalapeño",
+          "Blue Magic with blue cheese"
+        ],
+        "sponsored": false,
+        "at": 703
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "Hijazi Corner",
+    "location": "Old Marylebone Rd, London NW1 5RA",
+    "lat": 51.51839,
+    "lon": -0.16724,
+    "placeId": "e677ed9cd681",
+    "mentions": [
+      {
+        "videoId": "BcF5ObXoHRo",
+        "videoTitle": "Hard to believe this is the only Saudi Arabian restaurant in Europe…",
+        "rating": 4.8,
+        "rating_out_of": 5,
+        "sentiment": "positive",
+        "notes": "Chef Ayman's Saudi Arabian restaurant featuring traditional recipes from his mother. Topjaw praised the flavoursome dishes and authentic Saudi coffee service, describing it as the first such restaurant in Britain and Europe.",
+        "verdict": "Incredibly flavoursome; unbelievably authentic experience.",
+        "dishes": [
+          "Kabsa Dam'ah",
+          "Mutabbaq (stacked pie)",
+          "Masub (banana bread pudding)",
+          "Saudi coffee"
+        ],
+        "sponsored": false,
+        "at": 16
+      }
+    ],
+    "bestRating": 4.8,
+    "bestRatingOutOf": 5
   }
 ]
