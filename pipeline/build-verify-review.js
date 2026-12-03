@@ -114,14 +114,28 @@ function main() {
     }
   }
 
-  fs.writeFileSync(OUTPUT, buildHtml(items));
+  // Every creator restaurant on the map now, for the On the map tab
+  const onMap = [];
+  for (const [key, creator] of Object.entries(CREATORS)) {
+    const file = `../data/${key}.json`;
+    if (!fs.existsSync(file)) continue;
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const r of (Array.isArray(data) ? data : Object.values(data)[0])) {
+      const address = placeById.get(r.placeId)?.address || r.address || r.location || '';
+      const videos = (r.mentions || []).map(m => ({ id: m.videoId, title: m.videoTitle || 'Video' }));
+      onMap.push({ creator: key, creatorName: creator.name, colour: creator.colour, name: r.name, placeId: r.placeId || null, address, videos,
+        search: [r.name, address, creator.name, ...videos.map(v => v.title)].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '') });
+    }
+  }
+  onMap.sort((a, b) => a.name.localeCompare(b.name));
+  fs.writeFileSync(OUTPUT, buildHtml(items, onMap));
   const unsure = items.filter(i => !i.spot && i.kind !== 'pin');
   const counts = Object.keys(CREATORS).map(k => `${unsure.filter(i => i.creator === k).length} ${CREATORS[k].name}`).join(', ');
   console.log(`${unsure.length} picks to review (${counts}) + ${items.filter(i => i.spot).length} to spot-check + ${items.filter(i => i.kind === 'pin').length} pins → ${OUTPUT}` +
     (settled ? `; ${settled} more settled by your earlier answers` : ''));
 }
 
-function buildHtml(items) {
+function buildHtml(items, onMap = []) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -220,6 +234,13 @@ function buildHtml(items) {
   .suggestion button { padding: 6px 12px; border-radius: 16px; border: 1.5px solid rgba(0,0,0,0.15); background: none; cursor: pointer; font-weight: 600; font-size: 0.75rem; }
   body.suggestions-view #creator-tabs, body.suggestions-view #status-tabs, body.suggestions-view #export-btn,
   body.suggestions-view .progress-text, body.suggestions-view .help, body.suggestions-view #grid { display: none; }
+  .onmap-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0 0 12px; }
+  .onmap-controls input { flex: 1; min-width: 200px; padding: 8px 10px; font-size: 15px; border: 1px solid #ccc; border-radius: 8px; }
+  .onmap-controls select { padding: 8px; border-radius: 8px; }
+  .onmap-reasons { margin-top: 8px; font-size: 13px; }
+  .onmap-reasons button { margin: 2px 4px 2px 0; padding: 4px 8px; font-size: 13px; }
+  .onmap-removed { opacity: .55; }
+  .onmap-removed b { text-decoration: line-through; }
 </style>
 </head>
 <body>
@@ -233,6 +254,7 @@ function buildHtml(items) {
     <button class="tab" data-kind="pins">Pin check</button>
     <button class="tab" data-kind="suggestions">Creator suggestions</button>
     <button class="tab" data-kind="added">Added places</button>
+    <button class="tab" data-kind="onmap">On the map</button>
   </div>
   <div class="tabs" id="creator-tabs"></div>
   <div class="tabs" id="status-tabs">
@@ -811,11 +833,12 @@ creators.forEach(([key, label], i) => {
 document.querySelectorAll('#kind-tabs .tab').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('#kind-tabs .tab').forEach(t => t.classList.remove('active'));
   b.classList.add('active');
-  const other = b.dataset.kind === 'suggestions' || b.dataset.kind === 'added';
+  const other = b.dataset.kind === 'suggestions' || b.dataset.kind === 'added' || b.dataset.kind === 'onmap';
   document.body.classList.toggle('suggestions-view', other);
   document.getElementById('suggestions').hidden = !other;
   if (b.dataset.kind === 'suggestions') { loadSuggestions(); return; }
   if (b.dataset.kind === 'added') { loadAdded(); return; }
+  if (b.dataset.kind === 'onmap') { showOnMap(); return; }
   kindFilter = b.dataset.kind; refresh();
 }));
 
@@ -864,6 +887,58 @@ document.getElementById('suggestions').addEventListener('click', async e => {
 
 // Places people added in the app ("Can't find it? Add it"), newest first, so you can delete junk
 const KINDS = { eat: 'Restaurant', pub: 'Pub or bar', cafe: 'Café' };
+// Every creator restaurant on the map now (../data/<creator>.json), to search and take off any
+// that got through by mistake. A removal is saved like a Pin check "closed": geocode.js takes the
+// place off for every video of that creator, including future ones.
+const ON_MAP = ${JSON.stringify(onMap)};
+const MAP_REASONS = { closed: 'Closed', temporary: 'Temporary / pop-up', not_reviewed: 'Not actually reviewed', guest_recommendation: 'Guest recommendation', wrong_place: 'Wrong place', other: 'Other' };
+let onMapQuery = '', onMapCreator = 'all';
+function showOnMap() {
+  const box = document.getElementById('suggestions');
+  if (!box.querySelector('#onmap-search')) {
+    box.innerHTML = '<p class="help">All ' + ON_MAP.length + ' creator restaurants on the map. Search for one and <b>Remove</b> it if it got through by mistake: it comes off the map for that creator (every video) next time the map is rebuilt. Removals are saved with your other decisions, so Export as usual.</p>' +
+      '<div class="onmap-controls"><input id="onmap-search" type="search" placeholder="Search name, area or video…" autocomplete="off">' +
+      '<select id="onmap-creator"><option value="all">Everyone</option>' + [...new Map(ON_MAP.map(r => [r.creator, r.creatorName]))].map(([k, n]) => '<option value="' + k + '">' + esc(n) + '</option>').join('') + '<option value="removed">Removed by you</option></select>' +
+      '<span id="onmap-count" class="suggestion-meta"></span></div><div id="onmap-list"></div>';
+    const search = box.querySelector('#onmap-search');
+    search.value = onMapQuery;
+    search.addEventListener('input', () => { onMapQuery = search.value; renderOnMap(); });
+    box.querySelector('#onmap-creator').addEventListener('change', e => { onMapCreator = e.target.value; renderOnMap(); });
+    box.addEventListener('click', e => {
+      const r = ON_MAP[+e.target.closest('[data-onmap]')?.dataset.onmap];
+      if (!r) return;
+      const key = 'pin:' + r.creator + ':' + r.name;
+      if (e.target.matches('[data-remove]')) e.target.closest('.suggestion').querySelector('.onmap-reasons').hidden = false;
+      if (e.target.matches('[data-reason]')) {
+        state[key] = { kind: 'pin', creator: r.creator, name: r.name, placeId: r.placeId, remove: true, reason: e.target.dataset.reason, from: 'onmap' };
+        save(); renderOnMap();
+      }
+      if (e.target.matches('[data-undo]')) { delete state[key]; save(); renderOnMap(); }
+    });
+  }
+  renderOnMap();
+}
+function renderOnMap() {
+  const words = onMapQuery.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').split(/\\s+/).filter(Boolean);
+  const removed = r => state['pin:' + r.creator + ':' + r.name]?.remove;
+  const list = ON_MAP.map((r, i) => ({ r, i })).filter(({ r }) =>
+    (onMapCreator === 'all' || (onMapCreator === 'removed' ? removed(r) : r.creator === onMapCreator)) &&
+    words.every(w => r.search.includes(w)));
+  document.getElementById('onmap-count').textContent = list.length + ' shown · ' + ON_MAP.filter(removed).length + ' removed';
+  document.getElementById('onmap-list').innerHTML = list.slice(0, 200).map(({ r, i }) => {
+    const gone = removed(r);
+    const google = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(r.name + ', ' + (r.address || 'London'));
+    return '<div class="suggestion' + (gone ? ' onmap-removed' : '') + '" data-onmap="' + i + '"><div class="suggestion-text">' +
+      '<span class="creator" style="background:' + r.colour + '">' + esc(r.creatorName) + '</span> <b>' + esc(r.name) + '</b>' +
+      (r.address ? '<div class="suggestion-meta">' + esc(r.address) + '</div>' : '') +
+      '<div class="suggestion-meta">' + r.videos.map(v => '<a href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener">▶ ' + esc(v.title) + '</a>').join(' · ') +
+      ' · <a href="' + google + '" target="_blank" rel="noopener">Google Maps</a></div>' +
+      (gone ? '<div class="suggestion-meta"><b>Removed:</b> ' + esc(MAP_REASONS[gone && state['pin:' + r.creator + ':' + r.name].reason] || 'closed') + '</div>' : '') +
+      '<div class="onmap-reasons" hidden>Why? ' + Object.entries(MAP_REASONS).map(([k, l]) => '<button data-reason="' + k + '">' + l + '</button>').join(' ') + '</div>' +
+      '</div>' + (gone ? '<button data-undo>Undo</button>' : '<button data-remove>Remove</button>') + '</div>';
+  }).join('') + (list.length > 200 ? '<p class="help">Showing the first 200: search to narrow it down.</p>' : '');
+}
+
 async function loadAdded() {
   const box = document.getElementById('suggestions');
   if (!sb) { box.innerHTML = '<p class="help">Supabase didn’t load.</p>'; return; }
