@@ -2806,9 +2806,10 @@ const sbClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
   // ── New version? ──
   // A home-screen app on iPhone resumes where it left off instead of reloading, so it can run
   // old code for days. Each time SCRAN comes back on screen, check whether the app's files have
-  // changed since it loaded, and if so offer a refresh.
+  // changed since it loaded, and if so offer a refresh. The creators' restaurant lists count too,
+  // so new picks pushed live show the banner even when the code hasn't changed.
   const UpdateCheck = (() => {
-    const FILES = ['index.html', 'app.js', 'styles.css'];
+    const FILES = ['index.html', 'app.js', 'styles.css', ...CREATORS.map(c => `data/${c.key}.json`)];
     const banner = document.getElementById('update-banner');
     let _loaded = null;    // the files' versions when this page loaded
     let _lastCheck = 0;
