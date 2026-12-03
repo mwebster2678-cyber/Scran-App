@@ -2433,11 +2433,11 @@
     "bestRatingOutOf": 10
   },
   {
-    "name": "Santa Maria",
+    "name": "Santa Maria Pizzeria",
     "location": "Ealing",
-    "lat": 51.51247,
-    "lon": -0.30568,
-    "placeId": "3cc7301decb2",
+    "lat": 51.47749,
+    "lon": -0.19053,
+    "placeId": "5be862ad6730",
     "mentions": [
       {
         "videoId": "O9t75uMLYD8",
@@ -2453,6 +2453,61 @@
         ],
         "sponsored": false,
         "at": 3
+      }
+    ],
+    "bestRating": null,
+    "bestRatingOutOf": null
+  },
+  {
+    "name": "B. Penhale",
+    "location": "Smithfield",
+    "lat": 51.51862,
+    "lon": -0.10023510000000001,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "bTvOZY5XxeM",
+        "videoTitle": "London’s most exciting new food opening",
+        "rating": 8.8,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice visited this new restaurant and praised its original, unique menu. They reviewed oysters, mock turtle soup, crab, sausages with gravy and Irish curry sauce very positively, though found the pie slightly less impressive than other dishes.",
+        "verdict": "Exciting new restaurant with original, unique menu.",
+        "dishes": [
+          "Oysters",
+          "Mock turtle soup",
+          "Crab",
+          "Sausages with gravy and onion pillow",
+          "Irish curry sauce",
+          "Soda bread with Guinness treacle"
+        ],
+        "sponsored": false,
+        "at": 0
+      }
+    ],
+    "bestRating": 8.8,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Sarnie Social - delivery only",
+    "location": "Islington",
+    "lat": 51.543387599999996,
+    "lon": -0.1146666,
+    "placeId": null,
+    "mentions": [
+      {
+        "videoId": "f13OgO1qI60",
+        "videoTitle": "Is this London's best Christmas sandwich 🎄🥪 #food  #london",
+        "rating": null,
+        "rating_out_of": null,
+        "sentiment": "positive",
+        "notes": "Bite Twice reviewed their Christmas sandwich, finding it delicious with festive spices, crispy carrots, cranberry sauce and gravy. They said it tastes like Christmas dinner and called it 'a decent start' to finding the best Christmas sandwich in London, approving of it at £13.",
+        "verdict": "Delicious Christmas sandwich, festive flavours, definitely worth trying.",
+        "dishes": [
+          "Christmas sandwich"
+        ],
+        "sponsored": false,
+        "at": 12
       }
     ],
     "bestRating": null,
@@ -2489,6 +2544,31 @@
       }
     ],
     "bestRating": 10,
+    "bestRatingOutOf": 10
+  },
+  {
+    "name": "Norbert’s",
+    "location": "East Dulwich",
+    "lat": 51.46093,
+    "lon": -0.07999,
+    "placeId": "e6b0bf58f3a2",
+    "mentions": [
+      {
+        "videoId": "dxbCt6Pdawo",
+        "videoTitle": "London’s best rotisserie chicken. Baguette",
+        "rating": 8.4,
+        "rating_out_of": 10,
+        "sentiment": "positive",
+        "notes": "Bite Twice reviewed their grilled chicken baguette sandwich (£13). The chicken is wonderfully seasoned and juicy, with crispy onions, lettuce, and vinaigrette-soaked salad on fresh, easy-to-eat bread. Rated as probably the best grilled chicken sandwich they've had in London.",
+        "verdict": "Best grilled chicken baguette sandwich in London.",
+        "dishes": [
+          "Grilled chicken baguette sandwich"
+        ],
+        "sponsored": false,
+        "at": null
+      }
+    ],
+    "bestRating": 8.4,
     "bestRatingOutOf": 10
   }
 ]

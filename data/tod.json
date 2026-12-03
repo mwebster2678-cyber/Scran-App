@@ -4989,5 +4989,31 @@
   ],
   "bestRating": null,
   "bestRatingOutOf": null
+ },
+ {
+  "name": "161 Bar Mleczny Londyn",
+  "location": "London",
+  "lat": 51.4310457,
+  "lon": -0.059356,
+  "placeId": "eb616e4ba0d0",
+  "mentions": [
+   {
+    "videoId": "rlRf1GBjVAA",
+    "videoTitle": "‘The owners face at the end’ 🥹🥹🥹 #polish #polishfood #london #supportlocal",
+    "rating": null,
+    "rating_out_of": null,
+    "sentiment": "positive",
+    "notes": "The first ever Polish milk bar in London, opened with community support through a GoFundMe campaign. Tod visited, tried multiple dishes including hand-made dumplings from a 100-year-old family recipe and donated to help reach the owner's fundraising goal.",
+    "verdict": "Incredible food, amazing community spirit.",
+    "dishes": [
+     "Dumplings with cheese and potatoes and sauerkraut",
+     "Soup and main course"
+    ],
+    "sponsored": false,
+    "at": 0
+   }
+  ],
+  "bestRating": null,
+  "bestRatingOutOf": null
  }
 ]
